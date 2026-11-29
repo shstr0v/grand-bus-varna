@@ -1,0 +1,49 @@
+.pin {
+  --bus-green: #00b600;
+  position: relative;
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  vertical-align: middle;
+  font-family: var(--font-rounded), ui-rounded, system-ui, sans-serif;
+  line-height: 1;
+  user-select: none;
+}
+
+button.pin { cursor: pointer; }
+.pin:focus-visible { outline: 2px solid white; outline-offset: 3px; border-radius: 50%; }
+
+.badge {
+  position: absolute;
+  top: 71%;
+  right: 65%;
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  min-width: .91em;
+  height: .64em;
+  padding: 0 .18em;
+  border-radius: .09em;
+  background: #111;
+  color: var(--bus-green);
+  white-space: nowrap;
+}
+
+.badge > span { font-size: .35em; font-weight: 700; }
+.heading { position: absolute; inset: 0; display: grid; place-items: center; }
+.heading::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  aspect-ratio: 69 / 75;
+  left: 0;
+  /* Совмещаем центр круглой части SVG с координатой автобуса и выравниваем носик на север. */
+  top: -7.75%;
+  transform-origin: 50% 53.1%;
+  transform: rotate(-15.25deg);
+  background: url("../../../../Pin.svg") center / contain no-repeat;
+}
+.bus { position: relative; width: 65%; height: 65%; background: white; mask: url("/icons/bus.svg") center / contain no-repeat; }

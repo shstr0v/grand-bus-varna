@@ -1,0 +1,29 @@
+name: grand-varna-bus
+services:
+  backend:
+    extends: {file: docker-compose.base.yml, service: backend}
+    ports: ["${API_PORT:-8000}:8000"]
+  postgresql:
+    extends: {file: docker-compose.base.yml, service: postgresql}
+    ports: ["127.0.0.1:${LOCAL_DB_PORT:-5433}:5432"]
+  redis:
+    extends: {file: docker-compose.base.yml, service: redis}
+    ports: ["127.0.0.1:${LOCAL_REDIS_PORT:-6380}:6379"]
+  nginx:
+    extends: {file: docker-compose.base.yml, service: nginx}
+    ports: ["${GATEWAY_PORT:-8080}:80"]
+  worker:
+    extends: {file: docker-compose.base.yml, service: code}
+    profiles: [tasks]
+    command: taskiq worker --ack-type when_saved app.entrypoint.broker:setup_taskiq_broker
+    depends_on:
+      redis: {condition: service_healthy}
+  scheduler:
+    extends: {file: docker-compose.base.yml, service: code}
+    profiles: [tasks]
+    command: taskiq scheduler app.entrypoint.broker:setup_taskiq_scheduler
+    depends_on:
+      redis: {condition: service_healthy}
+volumes:
+  pgdata:
+  redisdata:

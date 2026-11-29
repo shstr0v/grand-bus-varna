@@ -1,0 +1,55 @@
+services:
+  code:
+    build: .
+    env_file: .env
+    environment:
+      DB_HOST: postgresql
+      DB_PORT: 5432
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+  backend:
+    extends: code
+    command: sh -c "alembic upgrade head && python -m app.entrypoint.web"
+    depends_on:
+      postgresql: {condition: service_healthy}
+      redis: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=2)"]
+      interval: 3s
+      timeout: 4s
+      retries: 20
+  postgresql:
+    image: postgres:17
+    volumes: [pgdata:/var/lib/postgresql/data]
+    environment:
+      POSTGRES_DB: ${DB_NAME}
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 2s
+      retries: 20
+  redis:
+    image: redis:7-alpine
+    volumes: [redisdata:/data]
+    environment:
+      REDISCLI_AUTH: ${REDIS_PASSWORD}
+    command: ["redis-server", "--requirepass", "${REDIS_PASSWORD}", "--appendonly", "yes"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 2s
+      retries: 20
+  nginx:
+    image: nginx:stable-alpine
+    environment:
+      TRANSPORT_HOST: www.varnatraffic.com
+      TRANSPORT_SCHEME: https
+      TRANSPORT_CORS_ORIGIN_REGEX: ${TRANSPORT_CORS_ORIGIN_REGEX:-https?://(localhost|127[.]0[.]0[.]1)(:[0-9]+)?}
+    volumes:
+      - ./nginx/default.conf.template:/etc/nginx/templates/default.conf.template:ro
+    depends_on:
+      backend: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "wget", "-qO", "/dev/null", "http://127.0.0.1/health"]
+      interval: 3s
+      retries: 10

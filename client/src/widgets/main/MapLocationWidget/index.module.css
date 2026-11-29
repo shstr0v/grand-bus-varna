@@ -1,0 +1,32 @@
+.location {
+  position: absolute;
+  right: max(12px, env(safe-area-inset-right));
+  bottom: calc(max(34px, env(safe-area-inset-bottom)) + 60px);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.status:not(:empty) {
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: var(--control);
+  font-size: 13px;
+}
+
+@container (max-width: 230px) {
+  .location {
+    bottom: calc(max(34px, env(safe-area-inset-bottom)) + 104px);
+  }
+}
+
+.marker {
+  width: 18px;
+  height: 18px;
+  border: 3px solid white;
+  border-radius: 50%;
+  background: #237aff;
+  box-shadow: 0 0 0 6px rgb(35 122 255 / 18%), 0 1px 5px rgb(0 0 0 / 40%);
+  pointer-events: none;
+}

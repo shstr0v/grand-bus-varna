@@ -1,0 +1,148 @@
+.header, .body, .preview, .footer > div {
+  width: min(100%, 42rem);
+  margin-inline: auto;
+  font-weight: 500;
+}
+
+.header { padding: 10px 20px 12px; }
+.heading { display: flex; align-items: center; gap: 9px; color: #c6c6c6; }
+.close {
+  margin-left: auto;
+  display: grid;
+  width: 32px;
+  height: 32px;
+  background: transparent;
+  border: 0;
+  place-items: center;
+  cursor: pointer;
+}
+.close:hover { color: white; }
+.destination { margin: 0; text-align: left; color: #aaa; font-size: 14px; }
+
+.body {
+
+  padding: 0 20px 12px;
+}
+.history summary {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  width: fit-content;
+  min-height: 42px;
+  cursor: pointer;
+  font-size: 13px;
+  color: #aaa;
+}
+.history summary::-webkit-details-marker { display: none; }
+.history[open] summary svg { transform: rotate(180deg); }
+
+.stops { list-style: none; margin: 0; padding: 0; }
+.row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 18px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+  min-height: 45px;
+  padding: 9px 4px;
+  color: #dedede;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.row::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 12px;
+  width: 2px;
+  background: #414141;
+}
+.row:first-child::before { top: 50%; }
+.row:last-child::before { bottom: 50%; }
+.dot {
+  z-index: 1;
+  justify-self: center;
+  display: grid;
+  place-items: center;
+  border: 2px solid #aaa;
+  border-radius: 50%;
+  width: 10px;
+  height: 10px;
+  background: #111111;
+}
+.row[data-status="passed"] { color: #929292; }
+.row[data-status="passed"] .dot { width: 14px; height: 14px; background: #343434; border: 0; }
+.row:is([data-status="current"], [data-status="next"]) .dot { background: #79dca4; border-color: #79dca4; box-shadow: 0 0 0 4px #21362b; }
+.status { display: block; margin-bottom: 2px; font-size: 12px; font-weight: 600; color: #79dca4; }
+.time { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.notice { padding: 12px 0; color: #aaa; }
+.notice button { cursor: pointer; color: #eee; text-decoration: underline; }
+
+.sheet[data-swipe-axis="y"] {
+  height: 100dvh;
+  max-height: 100dvh;
+  --sheet-offset: var(--drawer-snap-point-offset, 0px);
+  --translate-y: calc(var(--sheet-offset) + var(--drawer-swipe-movement-y, 0px));
+  background: #111111;
+  border-radius: 22px 22px 0 0;
+  --drawer-bleed-background: #111111;
+  /* The snap translation moves part of the popup below the viewport. Reserve
+     exactly that space so the footer follows the visible bottom during a drag. */
+  padding-bottom: max(0px, var(--translate-y));
+  transition-property: transform, padding-bottom, opacity;
+}
+/* On mount Base UI measures the snap offset after creating the popup. Use
+   the known compact height immediately so the first frame has the same target. */
+.sheet[data-compact] { --sheet-offset: max(0px, calc(100dvh - var(--compact-height))); }
+
+@starting-style {
+  .sheet[data-open] { transform: var(--closed-transform); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sheet[data-swipe-axis="y"] { transition-duration: 0s; }
+}
+
+.sheet [data-slot="drawer-swipe-handle"]::after { width: 38px; background: #65666d; }
+.scroll { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+.destination { padding-top: 5px; overflow-wrap: anywhere; color: #ceced2; }
+.destination span { color: #93949b; }
+.preview {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-top: 1px solid #34353b;
+  padding: 15px 20px;
+  color: #efeff2;
+  overflow-wrap: anywhere;
+}
+.preview svg { flex: none; color: #79dca4; }
+.preview time { margin-left: auto; }
+.count { padding: 14px 0 6px; border-top: 1px solid #34353b; font-size: 13px; color: #aaa; }
+.row:is([data-status="next"], [data-status="current"], [data-status="upcoming"])::before,
+.row[data-status="upcoming"] .dot { background: #70cb92; }
+.row[data-status="upcoming"] .dot { border-color: #70cb92; }
+.footer {
+  flex: none;
+  border-top: 1px solid #383941;
+  background: #111111;
+  padding: 10px 0 calc(10px + env(safe-area-inset-bottom));
+}
+.footer > div { display: flex; gap: 8px; padding: 0 20px; }
+.footer button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 16px;
+  border-radius: 14px;
+  background: #323641;
+  color: #94b9ff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.footer button:enabled:hover { background: #3c414d; }
+.footer button:disabled { cursor: default; }

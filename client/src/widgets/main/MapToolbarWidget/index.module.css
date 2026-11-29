@@ -1,0 +1,45 @@
+.toolbar {
+  position: absolute;
+  bottom: max(34px, env(safe-area-inset-bottom));
+  left: max(16px, env(safe-area-inset-left));
+  right: max(42px, env(safe-area-inset-right));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.transport {
+  display: inline-flex;
+  align-items: center;
+  height: 38px;
+  border-radius: 10px;
+  background: var(--control);
+  cursor: pointer;
+  pointer-events: auto;
+  gap: 8px;
+  padding-inline: 10px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+@container (max-width: 255px) {
+  .toolbar {
+    left: 8px;
+    right: 8px;
+    gap: 6px;
+  }
+}
+
+.status {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 0;
+  max-width: min(240px, 70%);
+  padding: 6px 10px;
+  background: var(--control);
+  border-radius: 8px;
+  font-size: 13px;
+}

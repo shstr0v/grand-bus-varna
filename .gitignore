@@ -1,0 +1,10 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+/Grand Varna Bus.pdf
+/Grand Varna Bus.docx
+/Grand Varna Bus — конкурс.zip
+/Конкурсни материали/Декларации/

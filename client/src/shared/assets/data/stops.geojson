@@ -1,0 +1,3818 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "id": 37, "name": "с. ИГНАТИЕВО" },
+      "geometry": { "type": "Point", "coordinates": [27.7668667, 43.2478] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 655, "name": "РАЗКЛОН КАМЕНАР /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.8919659, 43.2498] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 5,
+        "name": "ДОМ МАЙКА И ДЕТЕ/Виница/ /за ЖП гара/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.9878, 43.2497177] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 7, "name": "ТОПЛИВО /за Почивка/" },
+      "geometry": { "type": "Point", "coordinates": [27.8793, 43.2138672] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 9, "name": "В С У /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [28.0261841, 43.2602158] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 833, "name": "БЕЗАЛКОХОЛНА /За БП/" },
+      "geometry": { "type": "Point", "coordinates": [27.8598671, 43.2255325] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 903, "name": "ЧОНГОРА /от В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.8879547, 43.1776848] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 350, "name": "Мусала /център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8407536, 43.2487755] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2, "name": "Бл. 22" },
+      "geometry": { "type": "Point", "coordinates": [27.9216671, 43.2270164] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 18, "name": "К З /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8967342, 43.2004166] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 22, "name": "КОРАБА /за БП/" },
+      "geometry": { "type": "Point", "coordinates": [27.860117, 43.21908] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 21, "name": "КООПИЗКУПУВАНЕ /за ОПСО/" },
+      "geometry": { "type": "Point", "coordinates": [27.8774834, 43.21685] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 24, "name": "ПОЧИВКА/Обръщач/" },
+      "geometry": { "type": "Point", "coordinates": [27.956789, 43.2184258] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 850, "name": "МУСАЛА" },
+      "geometry": { "type": "Point", "coordinates": [27.8409843, 43.2494354] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 27, "name": "ОБРЪЩАЧ/Тополи/" },
+      "geometry": { "type": "Point", "coordinates": [27.8191833, 43.21213] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 29, "name": "НОВО СЕЛО/Тополи/ /за гробище/" },
+      "geometry": { "type": "Point", "coordinates": [27.8161831, 43.2193] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 31, "name": "ПЯСЪКА" },
+      "geometry": { "type": "Point", "coordinates": [27.8890667, 43.19085] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 33, "name": "АСПАРУХОВ МОСТ /за Петрол/" },
+      "geometry": { "type": "Point", "coordinates": [27.89045, 43.1931343] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 62, "name": "БРИЗ" },
+      "geometry": { "type": "Point", "coordinates": [27.94205, 43.2237167] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 4, "name": "КРЗ /за Петрол/" },
+      "geometry": { "type": "Point", "coordinates": [27.8929157, 43.1883163] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 560, "name": "БАЗАР ЛЕВСКИ-2 /за Явор/" },
+      "geometry": { "type": "Point", "coordinates": [27.9308662, 43.2198334] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 45, "name": "ЦЕНТЪР/Тополи/ /за Казашко/" },
+      "geometry": { "type": "Point", "coordinates": [27.820467, 43.2169838] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 1022, "name": "Зорница /До Лидл/" },
+      "geometry": { "type": "Point", "coordinates": [27.9307575, 43.2256622] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 49, "name": "МАКЕДОНСКИ ДОМ /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [27.9073334, 43.2043839] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 51, "name": "Пл. СЪЕДИНЕНИЕ /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [27.9215336, 43.21015] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 53, "name": "МУЗЕЯ /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [27.9183674, 43.2078] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 414, "name": "ТИС Север /тролеи Вл-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.8721828, 43.2394] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 250, "name": "КОМ /за газстанция/" },
+      "geometry": { "type": "Point", "coordinates": [27.84085, 43.2451668] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 58, "name": "ПАМЕТНИКА /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [27.9293671, 43.2157669] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 15, "name": "ЯВОР /от В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.933979, 43.2183723] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 64, "name": "СПАРТАК /срещу стадиона/" },
+      "geometry": { "type": "Point", "coordinates": [27.9118, 43.2199326] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 67, "name": "ТЕХНИКУМИТЕ/Сахаров/ /за Елпром/" },
+      "geometry": { "type": "Point", "coordinates": [27.8989658, 43.2205] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 69, "name": "ТИХ ТРУД /за Вл-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.8943672, 43.2231674] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 71, "name": "АПОСТОЛ СЛАВОВ /за Елпром/" },
+      "geometry": { "type": "Point", "coordinates": [27.8862171, 43.2244339] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 73, "name": "БАНКАТА /за Елпром/" },
+      "geometry": { "type": "Point", "coordinates": [27.87905, 43.2264] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 75, "name": "ЕЛПРОМ /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.8716831, 43.2224655] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 77, "name": "МЕТАЛ /за ЖП гара/" },
+      "geometry": { "type": "Point", "coordinates": [27.8663826, 43.2198334] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 79, "name": "КАРТОНАЖНА ФАБРИКА /за Одесос/" },
+      "geometry": { "type": "Point", "coordinates": [27.85825, 43.22315] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 81, "name": "ОДЕСОС /за Почивка/" },
+      "geometry": { "type": "Point", "coordinates": [27.851717, 43.2224159] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 83, "name": "АКАДЕМИЯТА/Княз Борис/ /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [27.9228668, 43.2079849] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 85, "name": "АКАЦИИТЕ /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [27.9362164, 43.2119] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 87, "name": "СВ. НИКОЛА /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [27.9484158, 43.2147331] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 753, "name": "ДЕТЕЛИНА-3" },
+      "geometry": { "type": "Point", "coordinates": [27.8488331, 43.2422676] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 185, "name": "ЗОРА/Златни пясъци/ /за Панорама/" },
+      "geometry": { "type": "Point", "coordinates": [28.0433826, 43.2961159] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 1019, "name": "Школа МВР -2 /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.8686161, 43.22613] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 205, "name": "ОПСО" },
+      "geometry": { "type": "Point", "coordinates": [27.8639832, 43.2127342] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 582, "name": "СЕВАСТОПОЛ - 2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.919817, 43.20585] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 97, "name": "ЯНКО МИХАЙЛОВ /към Цар Освободител/" },
+      "geometry": { "type": "Point", "coordinates": [27.9092674, 43.21655] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 351, "name": "БОГДАН /център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8443165, 43.25355] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 767, "name": "МИНЬОР-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [28.0113163, 43.23588] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 851, "name": "БОГДАН" },
+      "geometry": { "type": "Point", "coordinates": [27.8449173, 43.2538338] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 1020, "name": "Морска Гара -Хидробус \"Белла\"" },
+      "geometry": { "type": "Point", "coordinates": [27.9202213, 43.19569] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 535, "name": "АСПАРУХОВ МОСТ /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.8905163, 43.1930161] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 584, "name": "СПОРТНА ЗАЛА-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.9283, 43.20933] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 504, "name": "КРЗ-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8928833, 43.1884] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 156, "name": "РАЗКЛОН КУМАНОВО /от Вн/" },
+      "geometry": { "type": "Point", "coordinates": [27.9046841, 43.2504654] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 1021, "name": "Аспарухово -Хидробус \"Белла\"" },
+      "geometry": { "type": "Point", "coordinates": [27.9006119, 43.1836967] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 115, "name": "СТОЧНА ГАРА" },
+      "geometry": { "type": "Point", "coordinates": [27.9086666, 43.199] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 117, "name": "ПИРИН /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.9131832, 43.2128334] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 119, "name": "ПИКАДИЛИ/Чаталджа/" },
+      "geometry": { "type": "Point", "coordinates": [27.9187, 43.2164841] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 121, "name": "МИР /от ЖП Г, за Почивка/" },
+      "geometry": { "type": "Point", "coordinates": [27.9293327, 43.2231674] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 123, "name": "ЖЕЛЕЗНИ ВРАТА /за бл.22/" },
+      "geometry": { "type": "Point", "coordinates": [27.9247341, 43.2235336] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 357, "name": "ДЕТСКИ КЪТ /център/" },
+      "geometry": { "type": "Point", "coordinates": [27.90075, 43.18315] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 508, "name": "РАДИОЗАВОД-2 /до BauMax/" },
+      "geometry": { "type": "Point", "coordinates": [27.8756161, 43.2214851] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 128, "name": "УЧЕНИЧЕСКИ К-С /заминаващи/" },
+      "geometry": { "type": "Point", "coordinates": [27.95295, 43.21825] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 130, "name": "СРЕДНОШКОЛСКА /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.9488277, 43.2170029] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 132, "name": "СПОРТИСТ /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.93985, 43.2197838] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 134, "name": "ПЕТЯ ДУБАРОВА /за Вл-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.8797, 43.22785] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 136, "name": "ЯНКО КОСТОВ /за Одесос/" },
+      "geometry": { "type": "Point", "coordinates": [27.8648167, 43.2190323] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 138, "name": "ИВАН РИЛСКИ /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.887434, 43.2197342] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 140, "name": "ПАТРИАРХ ЕВТИМИЙ /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.901083, 43.2137337] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 142, "name": "БОРСАТА /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.8839836, 43.2204323] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 144, "name": "РАЗСАДНИКА /за Тополи/" },
+      "geometry": { "type": "Point", "coordinates": [27.82345, 43.22465] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 146, "name": "ГАРА ТОПОЛИ /за Казашко/" },
+      "geometry": { "type": "Point", "coordinates": [27.8129158, 43.2003174] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 148, "name": "ЛАВРЕНТИЙ" },
+      "geometry": { "type": "Point", "coordinates": [27.9017658, 43.20582] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 358, "name": "ПЪРВИ МАЙ /център/" },
+      "geometry": { "type": "Point", "coordinates": [27.9028168, 43.18037] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 151, "name": "БАЛКАНТУРИСТ /от Вн/" },
+      "geometry": { "type": "Point", "coordinates": [27.9060841, 43.23237] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 153, "name": "СВЕЖЕСТ" },
+      "geometry": { "type": "Point", "coordinates": [27.8973083, 43.2425728] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 155, "name": "ГОРСКА /от Вн/" },
+      "geometry": { "type": "Point", "coordinates": [27.8951111, 43.24981] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 284, "name": "ЗПЗ" },
+      "geometry": { "type": "Point", "coordinates": [27.8556328, 43.2162323] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 755, "name": "ВЕЖЕН-2 /за Вл-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.852684, 43.2428] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 160, "name": "ЛОЗАРСКА ВЪГЛЕН /от ВН/" },
+      "geometry": { "type": "Point", "coordinates": [27.9064, 43.2286339] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 162, "name": "МОСТА /за Виница/" },
+      "geometry": { "type": "Point", "coordinates": [27.95505, 43.2266] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 164, "name": "РАЗКЛОН  ВИНИЦА /за Виница/" },
+      "geometry": { "type": "Point", "coordinates": [27.9661674, 43.2287827] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 810, "name": "Благой Касабов за ЖП Гара" },
+      "geometry": { "type": "Point", "coordinates": [27.9058666, 43.2044678] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 952, "name": "Обръщач тролеи Аспарухово" },
+      "geometry": { "type": "Point", "coordinates": [27.8984165, 43.1815] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 949, "name": "ТИС Север обръщач тролеи" },
+      "geometry": { "type": "Point", "coordinates": [27.8716164, 43.23987] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 1023, "name": "Обръщач 2 ЖП Гара" },
+      "geometry": { "type": "Point", "coordinates": [27.9080181, 43.19997] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 99, "name": "РОЗА" },
+      "geometry": { "type": "Point", "coordinates": [27.91304, 43.2268066] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 359, "name": "СОКОЛ /център/" },
+      "geometry": { "type": "Point", "coordinates": [27.90715, 43.17742] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 278, "name": "ПИСАТЕЛ /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [28.0275669, 43.25128] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 182, "name": "ЧЕШМАТА/Виница/ /за Виница/" },
+      "geometry": { "type": "Point", "coordinates": [27.9773674, 43.2418671] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 184, "name": "ЧЕРНО МОРЕ/В-ца/ /за Аладжа м-р/" },
+      "geometry": { "type": "Point", "coordinates": [27.9840164, 43.2481] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 187,
+        "name": "ВИЛИТЕ/Аладжа манастир/ /за манастира/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.9987659, 43.2595] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 375, "name": "ЕЛПРОМ-3" },
+      "geometry": { "type": "Point", "coordinates": [27.8724327, 43.2220154] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 60, "name": "БАЗАР ЛЕВСКИ /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.9308, 43.22003] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 66, "name": "ПОБЕДА/Сахаров/ /за Елпром/" },
+      "geometry": { "type": "Point", "coordinates": [27.9023666, 43.2227669] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 89, "name": "РАЙКО ДАСКАЛОВ /за кк/" },
+      "geometry": { "type": "Point", "coordinates": [27.9687672, 43.2188] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 198, "name": "ДИМЧО ДЕБЕЛЯНОВ /за ОПСО/" },
+      "geometry": { "type": "Point", "coordinates": [27.90845, 43.2043] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 200, "name": "ЕЛИН ПЕЛИН /за ОПСО/" },
+      "geometry": { "type": "Point", "coordinates": [27.8972168, 43.2070656] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 202, "name": "ТОПЛА ВОДА /за ОПСО/" },
+      "geometry": { "type": "Point", "coordinates": [27.8868332, 43.21065] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 204, "name": "СМК" },
+      "geometry": { "type": "Point", "coordinates": [27.88015, 43.2129] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 206, "name": "МЕТРО /за Тополи/" },
+      "geometry": { "type": "Point", "coordinates": [27.86109, 43.22879] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 209, "name": "САМОЛЕТА/Акс-во/ /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.8245163, 43.2481155] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 211, "name": "ПОЩА/Акс-во/ /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.8200665, 43.254] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 91, "name": "СТАМБОЛИЙСКИ /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [27.9875336, 43.22328] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 236, "name": "ДЕВНЯ /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.8570328, 43.245533] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 238, "name": "АРМЕЙСКА /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.866169, 43.241127] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 240, "name": "КАТ /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.8704338, 43.23445] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 244, "name": "ЛЯТНО КИНО ТРАКИЯ /за Вл-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.9060173, 43.2149849] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 246, "name": "ВЕСЕЛИН ХАНЧЕВ /за Вл-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.8753166, 43.2284] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 588, "name": "СТУДЕНТСКА-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9612827, 43.21792] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 104, "name": "КАЛИН /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.8870831, 43.18368] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 251, "name": "ЧЕРНИ ВРЪХ /за газстанция/" },
+      "geometry": { "type": "Point", "coordinates": [27.8418, 43.2429] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 253,
+        "name": "ОБРЪЩАЧ-118 /газстанция/ /за Почивка/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.8451, 43.2406349] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 360, "name": "ОРЕЛ /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9096279, 43.1757927] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 275, "name": "КУКЕРИ /Златни пясъци/" },
+      "geometry": { "type": "Point", "coordinates": [28.0457325, 43.2991333] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 261, "name": "ГРОБИЩЕ/Виница/ /за В-ца/" },
+      "geometry": { "type": "Point", "coordinates": [27.9855843, 43.24077] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 263, "name": "ПКИ/МОЛ Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.8898659, 43.2214] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 265, "name": "ГЕОЗАЩИТА /за ОПСО/" },
+      "geometry": { "type": "Point", "coordinates": [27.8733158, 43.21747] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 267, "name": "МИНЬОР /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [28.0126171, 43.2367821] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 601, "name": "ЗОРА-2" },
+      "geometry": { "type": "Point", "coordinates": [27.8873672, 43.174633] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 106, "name": "ЦЕНТРАЛНА ПОЩА" },
+      "geometry": { "type": "Point", "coordinates": [27.90985, 43.2061157] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 387, "name": "ТОПОЛА /от Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.924, 43.1473351] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 108, "name": "ПОДСТАНЦИЯ ИЗГРЕВ /за Бриз/" },
+      "geometry": { "type": "Point", "coordinates": [27.9304829, 43.2260323] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 1, "name": "ЖП.ГАРА /заминаващи/" },
+      "geometry": { "type": "Point", "coordinates": [27.9111671, 43.19865] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 277, "name": "Ген. ЗАИМОВ /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [28.0179157, 43.2451324] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 279, "name": "ХОРИЗОНТ /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [28.028883, 43.2551651] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 281, "name": "МАДАРА/Зл.пясъци/ /за Република/" },
+      "geometry": { "type": "Point", "coordinates": [28.037, 43.2835846] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 530, "name": "МОРЯК-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.889822, 43.1892853] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 3, "name": "МЕДИЦИНСКИ К-С /до ТУ/" },
+      "geometry": { "type": "Point", "coordinates": [27.9343338, 43.2254829] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 293, "name": "ПРЕЧИСТ. СТАНЦИЯ /Тополи/ /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [27.7954826, 43.21908] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 361, "name": "А.КАЛЧЕВ /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.91775, 43.1688461] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 815, "name": "ЦЕНТЪР/Аксаково/-2" },
+      "geometry": { "type": "Point", "coordinates": [27.81795, 43.2587] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 112, "name": "ВОЕННА БОЛНИЦА /за Почивка/" },
+      "geometry": { "type": "Point", "coordinates": [27.9255333, 43.2262344] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 114, "name": "СОТИРА /до ТУ/" },
+      "geometry": { "type": "Point", "coordinates": [27.9389839, 43.2247162] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 50, "name": "ЛЕТИЩЕ /за Варна и КК/" },
+      "geometry": { "type": "Point", "coordinates": [27.8273, 43.23765] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 305, "name": "ОБРЪЩАЧ/39/ /за Почивка/" },
+      "geometry": { "type": "Point", "coordinates": [27.8749943, 43.2194023] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 313, "name": "НАРОДНИ БУДИТЕЛИ /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.894, 43.1833839] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 315, "name": "ЦЕНТЪР/Аксаково/ /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.8178673, 43.2586174] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 317, "name": "АЛЕН МАК /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [28.0198669, 43.2580338] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 319, "name": "МОЛ /ПФОЕ/" },
+      "geometry": { "type": "Point", "coordinates": [27.8878174, 43.22615] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 321, "name": "ТЕХНИКУМИТЕ/Сливница/ /за Вл-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.9003, 43.2190666] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 553, "name": "МУЗЕЯ /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.9165325, 43.2070656] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 509, "name": "В С У-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [28.0264835, 43.26018] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 593, "name": "БАЛКАН-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [28.00095, 43.2279663] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 510, "name": "8-ми ДЕКЕМВРИ /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.900383, 43.2037] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 515, "name": "ЯВОР /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.9335289, 43.2184448] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 912, "name": "ПОГЛЕД /квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.8795433, 43.2299957] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 129, "name": "КАРИН ДОМ" },
+      "geometry": { "type": "Point", "coordinates": [27.953167, 43.21488] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 133, "name": "МЛАДОСТ/Тополи/ /за Казашко/" },
+      "geometry": { "type": "Point", "coordinates": [27.822916, 43.2194672] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 569, "name": "ТИХ ТРУД-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.89415, 43.2230835] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 643, "name": "ВИНЗАВОД-2" },
+      "geometry": { "type": "Point", "coordinates": [27.863966, 43.2242165] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 135, "name": "НПКЧЕРНО МОРЕ /до Практикер/" },
+      "geometry": { "type": "Point", "coordinates": [27.8744335, 43.2227325] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 571, "name": "АПОСТОЛ СЛАВОВ-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8865, 43.2244339] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 551, "name": "Пл .СЪЕДИНЕНИЕ-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.9201164, 43.2095337] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 577, "name": "МЕТАЛ-2" },
+      "geometry": { "type": "Point", "coordinates": [27.8667164, 43.21915] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 558, "name": "ПАМЕТНИКА-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.9282284, 43.2155266] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 573, "name": "БАНКАТА-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8793, 43.22613] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 598, "name": "ВЯТЪРНА МЕЛНИЦА-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.9099331, 43.2265] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 586, "name": "ДЕЛФИНАРИУМА-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.9409332, 43.21417] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 125, "name": "ВОЕННА Б-ЦА/Смирненски/ /за Бриз/" },
+      "geometry": { "type": "Point", "coordinates": [27.9252338, 43.2266846] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 563, "name": "ХЕИ /за Явор/" },
+      "geometry": { "type": "Point", "coordinates": [27.9171162, 43.22048] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 566, "name": "ПОБЕДА /на ул. Сахаров/ /за Явор/" },
+      "geometry": { "type": "Point", "coordinates": [27.9023666, 43.22265] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 567, "name": "ТЕХНИКУМИТЕ/Сахаров/-2 /за Явор/" },
+      "geometry": { "type": "Point", "coordinates": [27.8992672, 43.2206841] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 570, "name": "ДОМ МЛАДОСТ-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8895168, 43.2261848] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 572, "name": "ДРАГАШ-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8828335, 43.225] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 574, "name": "ДЕТСКО ГРАДЧЕ-2 /за базар Левски/" },
+      "geometry": { "type": "Point", "coordinates": [27.8751, 43.224968] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 740, "name": "КАТ-2 /до КАТ/" },
+      "geometry": { "type": "Point", "coordinates": [27.8702164, 43.2346649] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 233, "name": "Бл 407 /Вл-вово/" },
+      "geometry": { "type": "Point", "coordinates": [27.8506165, 43.2514] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 585, "name": "АКАЦИИТЕ-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.936533, 43.212532] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 587, "name": "СВ.НИКОЛА-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.9477825, 43.21488] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 733, "name": "Бл.407/Вл-во/-2" },
+      "geometry": { "type": "Point", "coordinates": [27.84939, 43.25105] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 154, "name": "РАЗКЛ. КАМЕНАР /от Вн/" },
+      "geometry": { "type": "Point", "coordinates": [27.891964, 43.25004] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 524, "name": "ПОЧИВКА /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9561, 43.2183342] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 575, "name": "ЕЛПРОМ-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8715172, 43.22235] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 597, "name": "ЯНКО МИХАЙЛОВ-2 /посока Сливница/" },
+      "geometry": { "type": "Point", "coordinates": [27.9092159, 43.2166824] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 683, "name": "ЦЕНТЪР/Виница/-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9810658, 43.24545] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 605, "name": "ДЖАНАВАРА /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.8834839, 43.1839333] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 565, "name": "СТРУГА /за Явор/" },
+      "geometry": { "type": "Point", "coordinates": [27.9062672, 43.2200165] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 158, "name": "КАНТОНА /от Вн/" },
+      "geometry": { "type": "Point", "coordinates": [27.9054337, 43.23535] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 610, "name": "ВиК-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.9092674, 43.22238] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 592, "name": "ЕВКСИНОГРАД-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9940338, 43.2241325] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 620, "name": "ЕЛЕКТРОН-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.9245, 43.2175827] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 622, "name": "ЧЕРНОРИЗЕЦ ХРАБЪР-2 /до стадиона/" },
+      "geometry": { "type": "Point", "coordinates": [27.9270325, 43.2244148] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 362, "name": "ЛАГЕРА /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9340057, 43.1679] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 771, "name": "МАЙСТОР МАНОЛ-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [28.0185833, 43.26412] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 630, "name": "СРЕДНОШКОЛСКА-2 /за Почивка/" },
+      "geometry": { "type": "Point", "coordinates": [27.94842, 43.2166061] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 632, "name": "СПОРТИСТ-2 /за Почивка/" },
+      "geometry": { "type": "Point", "coordinates": [27.9388332, 43.2196159] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 634, "name": "ПЕТЯ ДУБАРОВА-2 /за Почивка/" },
+      "geometry": { "type": "Point", "coordinates": [27.8805027, 43.227726] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 636, "name": "ЯНКО КОСТОВ-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8647, 43.2187653] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 638, "name": "ИВАН РИЛСКИ-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.88875, 43.21885] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 640, "name": "ПАТРИАРХ ЕВТИМИЙ-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.9003, 43.21375] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 642, "name": "БОРСАТА-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8841324, 43.2202873] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 644, "name": "РАЗСАДНИКА-2" },
+      "geometry": { "type": "Point", "coordinates": [27.8237171, 43.2249832] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 646, "name": "ГАРА ТОПОЛИ-2" },
+      "geometry": { "type": "Point", "coordinates": [27.8126659, 43.20065] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 363, "name": "ЧИТАЛИЩЕ /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9363441, 43.16567] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 179, "name": "ЛОТОС /за Виница/" },
+      "geometry": { "type": "Point", "coordinates": [27.9432659, 43.2255821] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 662, "name": "МОСТА-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.953783, 43.226532] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 664, "name": "разклон ВИНИЦА-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.96535, 43.2278175] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 679, "name": "ЛОТОС-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9421158, 43.2250824] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 364, "name": " ГАЛАТА ЦЕНТЪР /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9376335, 43.1643677] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 583,
+        "name": "АКАДЕМИЯТА/Княз Борис/-2 /за център/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.9227, 43.2080345] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 189, "name": "ХЛЕБОЗАВОД" },
+      "geometry": { "type": "Point", "coordinates": [27.933466, 43.2318649] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 391, "name": "ГАЛАТА /обръщач/" },
+      "geometry": { "type": "Point", "coordinates": [27.9309826, 43.1614037] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 157, "name": "КАМЕНАР ЦЕНТЪР /от Вн/" },
+      "geometry": { "type": "Point", "coordinates": [27.9084835, 43.24848] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 700, "name": "ЕЛИН ПЕЛИН-2 /за Почивка/" },
+      "geometry": { "type": "Point", "coordinates": [27.8957157, 43.2071838] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 248, "name": "ПАРК-МУЗЕЙ ВЛ.ВАРНЕНЧИК /за Вл-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.8699169, 43.23123] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 6, "name": "ХАДЖИ ДИМИТЪР /за ЖП гара/" },
+      "geometry": { "type": "Point", "coordinates": [27.9169, 43.2255669] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 711, "name": "ПОЩА/Акс-во/-2 /за Акс-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.82015, 43.2542343] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 365, "name": "ХИДРОБАЗА /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8738728, 43.1875458] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 247, "name": "МЕБЕЛНА ПАЛАТА /за Вл-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.8708172, 43.2289848] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 736, "name": "ДЕВНЯ-2 /за център; П-ка/" },
+      "geometry": { "type": "Point", "coordinates": [27.8574657, 43.245] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 738, "name": "АРМЕЙСКА-2 /за център; П-ка/" },
+      "geometry": { "type": "Point", "coordinates": [27.86655, 43.2407341] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 366, "name": "ГРЕБНА БАЗА /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.8690662, 43.18755] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 8, "name": "РАДИОЗАВОД /до 2-те кули/" },
+      "geometry": { "type": "Point", "coordinates": [27.876276, 43.22169] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 367, "name": "ТУФЛА КУЛА /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.85001, 43.1815262] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 268, "name": "СТРАНДЖА /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [28.015, 43.2411346] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 368, "name": "ЗВЕЗДИЦА /от Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.8442669, 43.1585846] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 270, "name": "ИЗГРЕВ /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [28.0155163, 43.25395] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 760, "name": "ВИЛНА ЗОНА/Виница/-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9886665, 43.239] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 272, "name": "ЧАЙКА /Златни пясъци/ /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [28.0195675, 43.2662849] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 766, "name": "БОТАНИЧЕСКА ГРАДИНА-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [28.0064831, 43.2333832] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 770, "name": "ИЗГРЕВ-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [28.01515, 43.2537651] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 46, "name": "с. КАЗАШКО" },
+      "geometry": { "type": "Point", "coordinates": [27.8189659, 43.1991] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 271, "name": "МАЙСТОР МАНОЛ /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [28.0184174, 43.2625656] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 775, "name": "КУКЕРИ-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [28.0445175, 43.29865] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 778, "name": "ПИСАТЕЛ-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [28.0275841, 43.2514839] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 780, "name": "ЖУРНАЛИСТ-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [28.0326, 43.2613678] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 782, "name": "АКВА ПАРК-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [28.03745, 43.2801] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 795,
+        "name": "ПОЧИВКА/Пикадили парк/-2 /за център/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.9557838, 43.2161674] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 816, "name": "ПАЗАРА/Акс-во/-2" },
+      "geometry": { "type": "Point", "coordinates": [27.81545, 43.2613] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 773, "name": "ТРАВЕЛ/Златни пясъци/-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [28.03725, 43.2874832] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 283, "name": "РЕПУБЛИКА/Зл.пясъци/" },
+      "geometry": { "type": "Point", "coordinates": [28.0398674, 43.2749329] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 20,
+        "name": "АКАДЕМИЯТА/цар Освободител/ /от ЖПГ/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.9242172, 43.2075157] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 580, "name": "МЛЕКОЗАВОД-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8566666, 43.22625] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 590, "name": "ТРАКАТА-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9785328, 43.2225838] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 40, "name": "С М К-7 и 15" },
+      "geometry": { "type": "Point", "coordinates": [27.8802338, 43.21255] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 762, "name": "КАТЕДРАЛАТА-2 /за жпг,к.коплекси/" },
+      "geometry": { "type": "Point", "coordinates": [27.91045, 43.2056] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 602, "name": "ЦЕНТЪР/Аспарухово/-2 /за Зора/" },
+      "geometry": { "type": "Point", "coordinates": [27.8967, 43.18105] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 613,
+        "name": "ОКР. Б-ЦА/Цар Освободител/-2 /към Орбита/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.91495, 43.2136345] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 44,
+        "name": "ДИРЕКЦИЯТА/Зл. пясъци/ /за Панорама/"
+      },
+      "geometry": { "type": "Point", "coordinates": [28.038517, 43.2897339] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 124, "name": "НОВ КОРПУС ИУ /за бл.22/" },
+      "geometry": { "type": "Point", "coordinates": [27.9206333, 43.22415] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 544,
+        "name": "ДИРЕКЦИЯТА/Зл. пясъци/-2 /за Варна/"
+      },
+      "geometry": { "type": "Point", "coordinates": [28.0382671, 43.2890663] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 594, "name": "ЛЕТОВИЩЕ/кпп/-2 /изход от КК/" },
+      "geometry": { "type": "Point", "coordinates": [28.0067158, 43.2316322] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 685, "name": "ЗОРА/Златни пясъци/-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [28.043066, 43.2954826] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 745, "name": "ТРАНСФОРМАТОРА-2 /за Почивка/" },
+      "geometry": { "type": "Point", "coordinates": [27.9038162, 43.216217] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 282,
+        "name": "АКВА ПАРК/Зл.пясъци/ /за Република/"
+      },
+      "geometry": { "type": "Point", "coordinates": [28.0372162, 43.2794] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 54, "name": "ГЕОРГИ ПЕТЛЕШЕВ /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [27.88425, 43.22735] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 696, "name": "ФЕСТИВАЛЕН К-С-2 /за жпг/" },
+      "geometry": { "type": "Point", "coordinates": [27.9214325, 43.2031174] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 28, "name": "ЧИКО" },
+      "geometry": { "type": "Point", "coordinates": [27.8047, 43.2261] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 10, "name": "8-ми ДЕКЕМВРИ /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.9005, 43.2034836] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 90, "name": "ТРАКАТА /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [27.97735, 43.22188] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 32, "name": "ПОЛИГРАФИЯ /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [27.9055672, 43.2040825] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 369, "name": "ЧЕШМАТА/Звездица/ /от Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.8498325, 43.16005] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 324, "name": "КОЗИРКАТА" },
+      "geometry": { "type": "Point", "coordinates": [27.9099426, 43.20461] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 36, "name": "РОДОПА" },
+      "geometry": { "type": "Point", "coordinates": [27.8937168, 43.1946] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 52, "name": "ЧАТАЛДЖА /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [27.9246, 43.2126] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 41, "name": "НОВО ГРОБИЩЕ/Виница/" },
+      "geometry": { "type": "Point", "coordinates": [27.9976826, 43.2549667] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 39, "name": "ДЪРВЕН МОСТ /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [28.0156174, 43.248333] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 370, "name": "ЗВЕЗДИЦА ЦЕНТЪР /център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8372612, 43.15606] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 318, "name": "ТОДОР ВЛАЙКОВ" },
+      "geometry": { "type": "Point", "coordinates": [27.89965, 43.20672] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 371, "name": "ЧАЙКА /от Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.8482342, 43.1843338] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 61, "name": "ДУБРОВНИК /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.9245338, 43.22065] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 63, "name": "ХЕИ /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.91725, 43.22072] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 68, "name": "БИЗНЕС ПАРК" },
+      "geometry": { "type": "Point", "coordinates": [27.85665, 43.22735] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 72, "name": "ДРАГАШ /за Елпром/" },
+      "geometry": { "type": "Point", "coordinates": [27.8828659, 43.2251663] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 76, "name": "ЕЛЕКТРОТЕРМ /за Метал/" },
+      "geometry": { "type": "Point", "coordinates": [27.869, 43.2218323] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 80, "name": "МЛЕКОЗАВОД /за Тополи/" },
+      "geometry": { "type": "Point", "coordinates": [27.8553, 43.22675] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 84, "name": "СПОРТНА ЗАЛА /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [27.9298668, 43.2094154] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 88, "name": "СТУДЕНТСКА /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [27.9618, 43.2178345] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 372, "name": "РИБАРСКО СЕЛИЩЕ /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.8386326, 43.1847] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 323, "name": "ПОБЕДА/Цар Освободител/ /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [27.904417, 43.2255325] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 325, "name": "ЗЕЛЕНИКА /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.9166832, 43.221035] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 100, "name": "ПЕТРОЛ /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.90385, 43.1875648] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 373, "name": "АМОНАЛ /от Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.8210659, 43.182518] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 105, "name": "ДЖАНАВАРА /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.8840675, 43.18425] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 110, "name": "ВиК /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.9094334, 43.222084] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 374, "name": "х.ЗВЕЗДИЦА /от Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.80615, 43.1821] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 118, "name": "БИТОЛЯ /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.91575, 43.2146149] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 682, "name": "ЧЕШМАТА/Виница/-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9781342, 43.242733] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 608, "name": "ПОДСТАНЦИЯ ИЗГРЕВ-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.9301, 43.2261658] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 131, "name": "СТАДИОН ВАРНА /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.94288, 43.21933] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 137, "name": "РОДИНА /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.893383, 43.2171] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 141, "name": "АВТОГАРА /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.897047, 43.2154846] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 145, "name": "ЕКАРИСАЖ /за Казашко/" },
+      "geometry": { "type": "Point", "coordinates": [27.8145828, 43.20615] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 152, "name": "РОСИЦА" },
+      "geometry": { "type": "Point", "coordinates": [27.9046669, 43.2379646] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 660, "name": "БЛОКОВЕТЕ Каменар" },
+      "geometry": { "type": "Point", "coordinates": [27.913723, 43.2451553] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 376, "name": "ЛОЗАРСКА Константиново /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.796133, 43.18223] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 163, "name": "СВЕТКАВИЦА /за Виница/" },
+      "geometry": { "type": "Point", "coordinates": [27.9605, 43.2255821] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 386, "name": "ПРИБОЙ /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.93535, 43.1495667] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 180, "name": "ЗАХАРИ ДОНЧЕВ /за Виница/" },
+      "geometry": { "type": "Point", "coordinates": [27.9682674, 43.23472] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 191, "name": "МАТРОСКИ КЛУБ" },
+      "geometry": { "type": "Point", "coordinates": [27.9089, 43.2048] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 186, "name": "БОР /за Аладжа манастир/" },
+      "geometry": { "type": "Point", "coordinates": [28.0004826, 43.250515] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 190, "name": "ТЕХН. УНИВЕРСИТЕТ /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.9378166, 43.22257] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 857, "name": "ДЕТСКИ КЪТ /от В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.9006176, 43.1832352] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 201, "name": "ХРИСТО БОТЕВ /за ОПСО/" },
+      "geometry": { "type": "Point", "coordinates": [27.8918171, 43.2080345] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 216, "name": "Бл. 222/К. градина/ /за Вл-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.8616333, 43.2348328] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 14, "name": "АЛАДЖА МАНАСТИР" },
+      "geometry": { "type": "Point", "coordinates": [28.0178165, 43.2774658] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 501, "name": "ЖП Гара-2 /пристигащи/" },
+      "geometry": { "type": "Point", "coordinates": [27.9108334, 43.1990166] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 858, "name": "ПЪРВИ МАЙ /от В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.9032326, 43.1798325] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 237, "name": "МУРГАШ /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.859417, 43.2417] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 861, "name": "А.КАЛЧЕВ /от В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.91805, 43.1681328] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 503, "name": "МЕДИЦИНСКИ КОМПЛЕКС -2 /до МКС/" },
+      "geometry": { "type": "Point", "coordinates": [27.9351768, 43.2254753] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 254, "name": "ДЕТЕЛИНА /за център иТополи/" },
+      "geometry": { "type": "Point", "coordinates": [27.8495674, 43.2427] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 139, "name": "ВАМО /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.8806324, 43.22098] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 507, "name": "ТОПЛИВО Вх 2" },
+      "geometry": { "type": "Point", "coordinates": [27.8739, 43.2116852] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 413, "name": "Кап.ПЕТКО ВОЙВОДА /квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.84793, 43.24688] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 169, "name": "СТОПАНСКИ ДВОР" },
+      "geometry": { "type": "Point", "coordinates": [27.8938675, 43.1527672] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 761, "name": "ГРОБИЩЕ/Виница/-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9854832, 43.24075] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 43, "name": "БИЗНЕС ПАРК /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.85645, 43.2296181] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 280, "name": "ЖУРНАЛИСТ /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [28.031517, 43.26025] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 862, "name": "ЛАГЕРА /от В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.9339161, 43.1679649] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 710, "name": "ДЗС/Акс-во/-2 /за Акс-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.8215332, 43.2515678] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 93, "name": "БАЛКАН /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [28.0011673, 43.2278824] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 111, "name": "ПОДВИС /за Бриз/" },
+      "geometry": { "type": "Point", "coordinates": [27.9148331, 43.22725] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 863, "name": "ЧИТАЛИЩЕ" },
+      "geometry": { "type": "Point", "coordinates": [27.9362659, 43.1655655] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 797, "name": "ОСЪМ /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8765163, 43.2395821] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 529, "name": "НОВО СЕЛО/Тополи/-2 /за Тополи/" },
+      "geometry": { "type": "Point", "coordinates": [27.8162174, 43.21915] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 534, "name": "ЦЕНТРАЛНА АВТОБАЗА-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8898659, 43.2312] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 686, "name": "БОР-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9996834, 43.2512665] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 516, "name": "ЖП Гара-4 /пл.Славейков/" },
+      "geometry": { "type": "Point", "coordinates": [27.9131622, 43.19883] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 552, "name": "ЧАТАЛДЖА-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.9238338, 43.21235] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 554, "name": "ГЕОРГИ ПЕТЛЕШЕВ-2 /за Почивка/" },
+      "geometry": { "type": "Point", "coordinates": [27.8847332, 43.22727] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 591, "name": "СТАМБОЛИЙСКИ-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9872341, 43.223465] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 596, "name": "ТРАКИЯ-2 /за центъра/" },
+      "geometry": { "type": "Point", "coordinates": [27.9068832, 43.2115326] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 274, "name": "ВИКИНГ /за ОПСО/" },
+      "geometry": { "type": "Point", "coordinates": [27.87, 43.2166672] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 518, "name": "К З  /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.895834, 43.2005348] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 532, "name": "ПОЛИГРАФИЯ-2 /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.9056, 43.2043152] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 614, "name": "СОТИРА-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.9386158, 43.2248] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 624, "name": "НОВ КОРПУС ИУ-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.9206161, 43.22405] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 257,
+        "name": "КАЙСИЕВА ГРАДИНА /за център и Тополи/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.8571663, 43.2367821] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 631, "name": "СТАДИОН ВАРНА-2 /за Почивка/" },
+      "geometry": { "type": "Point", "coordinates": [27.9428673, 43.21905] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 635, "name": "НПКЧЕРНО МОРЕ-2 /до 2те кули/" },
+      "geometry": { "type": "Point", "coordinates": [27.8745327, 43.2229347] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 641, "name": "АВТОГАРА-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.896534, 43.2154] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 645, "name": "ЕКАРИСАЖ-2" },
+      "geometry": { "type": "Point", "coordinates": [27.8149, 43.206] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 864, "name": "ГАЛАТА ЦЕНТЪР" },
+      "geometry": { "type": "Point", "coordinates": [27.93745, 43.1644173] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 188, "name": "БРАТЯ БЪКСТОН" },
+      "geometry": { "type": "Point", "coordinates": [27.9189167, 43.2187347] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 941, "name": "ПЕТРОЛ /Обръщач/" },
+      "geometry": { "type": "Point", "coordinates": [27.9037838, 43.1875] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 865, "name": "ХИДРОБАЗА /от В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.8748837, 43.1879158] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 703, "name": "ЗВЕЗДА-2 /за Почивка/" },
+      "geometry": { "type": "Point", "coordinates": [27.8827667, 43.2113152] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 721, "name": "ХЕМУС-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8827, 43.2337837] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 734,
+        "name": "кап.ПЕТКО ВОЙВОДА-2 /за център; П-ка/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.8486824, 43.246067] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 814,
+        "name": "пл.СЪЕДИНЕНИЕ/Цар Освободител/-2 /до Орбита/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.9209328, 43.209568] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 746, "name": "ВЕСЕЛИН ХАНЧЕВ-2 /за Почивка/" },
+      "geometry": { "type": "Point", "coordinates": [27.8761673, 43.2280159] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 866, "name": "ГРЕБНА БАЗА /от В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.86995, 43.18785] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 757, "name": "КАЙСИЕВА ГРАДИНА-2 /за Вл-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.85705, 43.2364655] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 764,
+        "name": "ГАЗОСТАНЦИЯ/Цар Освободител/-2 /за Почивка/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.8942661, 43.2319336] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 867, "name": "ТУФЛА КУЛА /от В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.8499317, 43.1815643] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 16, "name": "ЖП Гара-3  /пл. Славейков/" },
+      "geometry": { "type": "Point", "coordinates": [27.9127312, 43.1988068] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 779, "name": "ХОРИЗОНТ-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [28.0288, 43.25522] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 868, "name": "ЗВЕЗДИЦА /за В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.84435, 43.1585655] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 539, "name": "ДЪРВЕН МОСТ-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [28.0154839, 43.2477837] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 869, "name": "ЧЕШМАТА на ЗВЕЗДИЦА /за В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.8497829, 43.1600151] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 550, "name": "ЛЕТИЩЕ-2 /за Аксаково/" },
+      "geometry": { "type": "Point", "coordinates": [27.8270149, 43.23767] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 564, "name": "СПАРТАК /до стадиона/" },
+      "geometry": { "type": "Point", "coordinates": [27.9119167, 43.2198] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 276, "name": "ПАНОРАМА /Зл.пясъци/ /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [28.0502834, 43.305] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 310, "name": "БЛАГОЙ КАСАБОВ" },
+      "geometry": { "type": "Point", "coordinates": [27.90555, 43.2034] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 221, "name": "ХЕМУС /за Вл-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.8822, 43.23395] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 65, "name": "СТРУГА /за Вл-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.90645, 43.22005] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 101, "name": "ЗОРА /за Бриз/" },
+      "geometry": { "type": "Point", "coordinates": [27.8875, 43.1746826] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 70, "name": "ДОМ МЛАДОСТ /за Вл-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.8881836, 43.2269325] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 74, "name": "ДЕТСКО ГРАДЧЕ /за Елпром/" },
+      "geometry": { "type": "Point", "coordinates": [27.8748169, 43.2247849] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 107, "name": "МУЗЕЯ/Съборни/" },
+      "geometry": { "type": "Point", "coordinates": [27.9148827, 43.2082825] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 102, "name": "ЦЕНТЪР/Аспарухово/ /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.8972, 43.18062] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 416, "name": "КАУФЛАНД /до магазина/" },
+      "geometry": { "type": "Point", "coordinates": [27.8807, 43.2356148] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 126, "name": "ОКР. БОЛНИЦА/Ген Колев/" },
+      "geometry": { "type": "Point", "coordinates": [27.9201832, 43.2143822] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 150, "name": "ЛОЗАРСКА/Акс-во/ /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.832016, 43.2437172] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 183, "name": "ЦЕНТЪР/Виница/ /за Аладжа м-р/" },
+      "geometry": { "type": "Point", "coordinates": [27.9809341, 43.2451668] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 659, "name": "КАМЕНАР ЦЕНТЪР /за Вн/" },
+      "geometry": { "type": "Point", "coordinates": [27.90815, 43.2486153] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 870, "name": "ЧАЙКА /за В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.8483372, 43.1843262] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 269, "name": "ЛЕТОВИЩЕ /за Виница/" },
+      "geometry": { "type": "Point", "coordinates": [27.9950829, 43.2341] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 260, "name": "ВИЛНА ЗОНА/Виница/ /за В-ца/" },
+      "geometry": { "type": "Point", "coordinates": [27.9880333, 43.2394676] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 82, "name": "СЕВАСТОПОЛ /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [27.9177, 43.2068672] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 781, "name": "МАДАРА-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [28.0373669, 43.2853851] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 322, "name": "ДОМ МЛАДОСТ/ул.Вяра/ /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.8892326, 43.2276154] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 650, "name": "ЛОЗАРСКА/Акс-во/-2" },
+      "geometry": { "type": "Point", "coordinates": [27.8316326, 43.2440834] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 936, "name": "НАВЕСА /от В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.79045, 43.174984] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 628, "name": "УЧЕНИЧЕСКИ К-С-2 /пристигащи/" },
+      "geometry": { "type": "Point", "coordinates": [27.9530334, 43.2182] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 576, "name": "ЕЛЕКТРОТЕРМ-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8692, 43.2217827] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 633, "name": "МЛАДОСТ/Т-ли/-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.8228664, 43.219265] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 680, "name": "ЗАХАРИ ДОНЧЕВ-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.96815, 43.23535] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 774, "name": "ВИКИНГ-2 /за Почивка/" },
+      "geometry": { "type": "Point", "coordinates": [27.87015, 43.2166] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 203, "name": "ЗВЕЗДА /за ОПСО/" },
+      "geometry": { "type": "Point", "coordinates": [27.8828831, 43.2114677] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 749, "name": "СТАДИОНА/Вл-во/-2 /за Почивка/" },
+      "geometry": { "type": "Point", "coordinates": [27.84375, 43.246067] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 259, "name": "ЧЕРНОМОРЕЦ/Виница/ /за В-ца/" },
+      "geometry": { "type": "Point", "coordinates": [27.9917831, 43.2356339] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 314,
+        "name": "пл.СЪЕДИНЕНИЕ/Цар Освободител/ /за квартали/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.92045, 43.2101822] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 821,
+        "name": "ТЕХНИКУМИТЕ/Сливница/-2 /за Почивка/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.900116, 43.21905] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 86, "name": "ДЕЛФИНАРИУМА /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [27.94115, 43.2138329] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 94, "name": "ЛЕТОВИЩЕ/кпп/ /вход КК/" },
+      "geometry": { "type": "Point", "coordinates": [28.0064335, 43.23155] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 103, "name": "ЛЮБЕН  КАРАВЕЛОВ /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.89065, 43.18395] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 579, "name": "КАРТОНАЖНА ФАБРИКА-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8579, 43.223] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 109, "name": "ПРОЕКТАНТСКА /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [27.91235, 43.2159157] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 120, "name": "ЕЛЕКТРОН /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.9240665, 43.2171173] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 589, "name": "РАЙКО ДАСКАЛОВ-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9682, 43.2188] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 143, "name": "ВИНЗАВОД /за Тополи/" },
+      "geometry": { "type": "Point", "coordinates": [27.8634, 43.2244835] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 876, "name": "ЛОЗАРСКА Константиново /от В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.7947826, 43.1821327] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 612, "name": "ВОЕННА БОЛНИЦА-2 /за Вл-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.9254169, 43.226368] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 159, "name": "ТРАФОПОСТ /от Вн/" },
+      "geometry": { "type": "Point", "coordinates": [27.8993683, 43.249382] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 611, "name": "ПОДВИС-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.9146, 43.22735] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 239, "name": "ТИС СЕВЕР /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.87135, 43.23892] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 181, "name": "д-р Николаев /за Виница/" },
+      "geometry": { "type": "Point", "coordinates": [27.9726, 43.2392349] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 196, "name": "ФЕСТИВАЛЕН КОМПЛЕКС /за Почивка/" },
+      "geometry": { "type": "Point", "coordinates": [27.9216175, 43.20315] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 197, "name": "БАСЕЙНА /за Почивка/" },
+      "geometry": { "type": "Point", "coordinates": [27.9207, 43.1988335] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 243, "name": "ВЪЗРАЖДАНЕ /за  Вл-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.8864174, 43.23332] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 252, "name": "ВИХРЕН /за газстанция/" },
+      "geometry": { "type": "Point", "coordinates": [27.844717, 43.2406654] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 377, "name": "РАЗКЛОН КОНСТАНТИНОВО /от Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.7763176, 43.1670341] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 34, "name": "ЦЕНТРАЛНА АВТОБАЗА /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [27.88995, 43.23105] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 256, "name": "ОБЩЕЖИТИЕТО /за център и Тополи/" },
+      "geometry": { "type": "Point", "coordinates": [27.8574162, 43.2390671] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 96, "name": "ТРАКИЯ /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.9069, 43.2117] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 754, "name": "ДЕТЕЛИНА-2 /за Вл-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.8488331, 43.2434158] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 262, "name": "КАТЕДРАЛАТА /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.9106827, 43.2059174] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 273,
+        "name": "ТРАВЕЛ/Златни пясъци/ /за Република/"
+      },
+      "geometry": { "type": "Point", "coordinates": [28.0371666, 43.2873344] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 916, "name": "КАУФЛАНД /срещу магазина/" },
+      "geometry": { "type": "Point", "coordinates": [27.8804665, 43.2355843] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 326, "name": "ПОЧИВКА/Mitsubishi/ /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.9530334, 43.2161331] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 295, "name": "Пикадили парк /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [27.9560661, 43.21605] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 378, "name": "КОНСТАНТИНОВО /център/" },
+      "geometry": { "type": "Point", "coordinates": [27.7780666, 43.1637] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 521, "name": "КООПИЗКУПУВАНЕ-2 /за Почивка/" },
+      "geometry": { "type": "Point", "coordinates": [27.87715, 43.21697] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 533, "name": "РОДОПА /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8940659, 43.1947174] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 536, "name": "ПЯСЪКА /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.889183, 43.19095] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 739, "name": "ТИС СЕВЕР-2 /до ТЕЦ/" },
+      "geometry": { "type": "Point", "coordinates": [27.8711, 43.2386665] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 557, "name": "ПИВОВАРЕН ЗАВОД-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8526173, 43.2272339] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 603, "name": "ЛЮБЕН КАРАВЕЛОВ-2 /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.8910675, 43.1837] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 235, "name": "ХИМИК /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.8524342, 43.2461] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 609, "name": "ПРОЕКТАНТСКА-2 /към Орбита/" },
+      "geometry": { "type": "Point", "coordinates": [27.9122658, 43.2156677] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 623, "name": "ЖЕЛЕЗНИ ВРАТА-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.9248333, 43.223465] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 637, "name": "РОДИНА-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8932171, 43.2169151] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 663, "name": "СВЕТКАВИЦА-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9609165, 43.2261162] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 661, "name": "РЕЗЕРВОАРА-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9488659, 43.2263832] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 681, "name": "д-р Николаев-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.97365, 43.23987] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 706, "name": "МЕТРО-2 /за Почивка/" },
+      "geometry": { "type": "Point", "coordinates": [27.8631, 43.2311172] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 737, "name": "МУРГАШ-2 /за център; П-ка/" },
+      "geometry": { "type": "Point", "coordinates": [27.8607159, 43.2414] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 741, "name": "ГЕОРГИ ГЕОРГИЕВ-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8739166, 43.23403] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 752, "name": "ВИХРЕН-2 /за Почивка/" },
+      "geometry": { "type": "Point", "coordinates": [27.8448, 43.2406845] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 747, "name": "МЕБЕЛНА ПАЛАТА-2 /за Почивка/" },
+      "geometry": { "type": "Point", "coordinates": [27.8697166, 43.2290154] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 751, "name": "ЧЕРНИ ВРЪХ-2 /за Почивка/" },
+      "geometry": { "type": "Point", "coordinates": [27.8417339, 43.2431] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 684, "name": "ЧЕРНО МОРЕ/Виница/-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9834328, 43.24785] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 756, "name": "ОБЩЕЖИТИЕТО-2 /за Вл-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.85755, 43.2389336] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 417, "name": "3-ти МАРТ /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8808842, 43.2398338] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 379, "name": "ПАРАКЛИСА /за Галата/" },
+      "geometry": { "type": "Point", "coordinates": [27.8959332, 43.1536331] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 777, "name": "Ген. Заимов-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [28.0185337, 43.246] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 639, "name": "ВАМО-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.880806, 43.220787] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 817, "name": "АЛЕН МАК-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [28.02005, 43.258] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 698, "name": "ДИМЧО ДЕБЕЛЯНОВ-2" },
+      "geometry": { "type": "Point", "coordinates": [27.90815, 43.2036324] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 702, "name": "ТОПЛА ВОДА-2 /за Почивка/" },
+      "geometry": { "type": "Point", "coordinates": [27.8865166, 43.21045] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 701, "name": "ХРИСТО БОТЕВ-2 /за Почивка/" },
+      "geometry": { "type": "Point", "coordinates": [27.8904171, 43.2083168] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 763, "name": "ПКИ/МОЛ Варна/-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8891, 43.2207832] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 735, "name": "ХИМИК-2 /за център; П-ка/" },
+      "geometry": { "type": "Point", "coordinates": [27.8524, 43.2458649] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 768, "name": "СТРАНДЖА-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [28.0141, 43.23982] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 813, "name": "НАРОДНИ БУДИТЕЛИ-2 /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.893734, 43.1834679] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 245, "name": "ТРАНСФОРМАТОРА /за Вл-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.9034672, 43.216835] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 818, "name": "ТОДОР ВЛАЙКОВ-2" },
+      "geometry": { "type": "Point", "coordinates": [27.8996, 43.2066154] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 95, "name": "ЦЕНТРАЛНА  ПОЩА/апт. Санита/" },
+      "geometry": { "type": "Point", "coordinates": [27.9103, 43.2069168] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 56, "name": "СВ.СВ.КОНСТАНТИН И ЕЛЕНА" },
+      "geometry": { "type": "Point", "coordinates": [28.0108337, 43.2326164] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 709, "name": "САМОЛЕТА/Акс-во/-2 /за Акс-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.8251, 43.24795] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 98, "name": "ВЯТЪРНА МЕЛНИЦА /за Бриз/" },
+      "geometry": { "type": "Point", "coordinates": [27.909483, 43.22625] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 116, "name": "НЕПТУН /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.9127, 43.20935] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 147, "name": "ГРОБИЩЕ /Тополи/" },
+      "geometry": { "type": "Point", "coordinates": [27.8066, 43.22445] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 199, "name": "ГЕОРГИ КИРКОВ /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.9019165, 43.2065849] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 545, "name": "ЦЕНТЪР/Тополи/-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.8206329, 43.2169838] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 316, "name": "ПАЗАРА/Акс-во/ /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.81555, 43.2611] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 561, "name": "ДУБРОВНИК-2 /за Явор/" },
+      "geometry": { "type": "Point", "coordinates": [27.9244843, 43.2204323] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 769, "name": "ЛЕТОВИЩЕ - 2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9975338, 43.2334671] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 161, "name": "РЕЗЕРВОАРА /за Виница/" },
+      "geometry": { "type": "Point", "coordinates": [27.9493675, 43.226284] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 25, "name": "СЛАДКАРСКИ ЦЕХ/Аксаково/" },
+      "geometry": { "type": "Point", "coordinates": [27.81335, 43.26317] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 57, "name": "ПИВОВАРЕН ЗАВОД /за Тополи/" },
+      "geometry": { "type": "Point", "coordinates": [27.8519173, 43.22765] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 92, "name": "ЕВКСИНОГРАД /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [27.9943333, 43.22375] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 30, "name": "МОРЯК /за петрол/" },
+      "geometry": { "type": "Point", "coordinates": [27.8898, 43.18915] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 604, "name": "КАЛИН-2 /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.8875332, 43.18342] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 929, "name": "КРУШКИТЕ" },
+      "geometry": { "type": "Point", "coordinates": [27.843317, 43.1349] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 765, "name": "ГЕОЗАЩИТА-2 /за Почивка/" },
+      "geometry": { "type": "Point", "coordinates": [27.8732, 43.21735] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 750, "name": "КОМ-2 /за Почивка/" },
+      "geometry": { "type": "Point", "coordinates": [27.8408337, 43.24545] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 743, "name": "ВЪЗРАЖДАНЕ-2 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.886116, 43.2332649] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 210, "name": "ДЗС/Акс-во/ /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.8214169, 43.2515] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 697, "name": "БАСЕЙНА-2 /за жпг/" },
+      "geometry": { "type": "Point", "coordinates": [27.92085, 43.1992] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 625,
+        "name": "ВОЕННА Б-ЦА/Смирненски/2 /за център/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.9251328, 43.2268] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 241, "name": "ГЕОРГИ  ГЕОРГИЕВ /за Вл-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.8730659, 43.2341347] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 234, "name": "кап.ПЕТКО ВОЙВОДА /до пазара/" },
+      "geometry": { "type": "Point", "coordinates": [27.84875, 43.2462349] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 656, "name": "ГОРСКА /за Вн/" },
+      "geometry": { "type": "Point", "coordinates": [27.894516, 43.2500153] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 382, "name": "ЧИГАНА /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9330521, 43.1579247] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 383, "name": "РАКИТНИКА /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9322166, 43.1353] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 384, "name": "ПОДЕЛЕНИЕТО /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9365768, 43.15338] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 385, "name": "ВЕТЕРАН /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9304829, 43.1417] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 886, "name": "ПРИБОЙ /от В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.935, 43.1496658] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 399, "name": "ЗАВОЯ /за Галата/" },
+      "geometry": { "type": "Point", "coordinates": [27.930584, 43.1481667] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 396, "name": "МОСТА  /от Галата/" },
+      "geometry": { "type": "Point", "coordinates": [27.9221325, 43.1292648] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 389, "name": "КАНТАРА /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.8826, 43.142067] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 905, "name": "ЗАВОЯ /от В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.930233, 43.1482658] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 392, "name": "ГРОБИЩЕН ПАРК" },
+      "geometry": { "type": "Point", "coordinates": [27.8819675, 43.1397171] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 689, "name": "КПТМ" },
+      "geometry": { "type": "Point", "coordinates": [27.9337063, 43.2318] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 882, "name": "ЧИГАНА /от В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.9329834, 43.1578331] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 883, "name": "РАКИТНИКА /от В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.9320831, 43.1356163] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 884, "name": "ПОДЕЛЕНИЕТО /от В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.9364166, 43.1535] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 658, "name": "РАЗКЛОН КУМАНОВО /за Вн/" },
+      "geometry": { "type": "Point", "coordinates": [27.9045162, 43.25055] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 887, "name": "ТОПОЛА /за В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.9240665, 43.1472] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 932, "name": "КАСИОПЕЯ" },
+      "geometry": { "type": "Point", "coordinates": [27.8409, 43.1548653] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 654, "name": "СВЕЖЕСТ /за Вн/" },
+      "geometry": { "type": "Point", "coordinates": [27.8976173, 43.24231] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 394, "name": "ПАРАКЛИС СВ. МАРИНА /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9306831, 43.1322174] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 397, "name": "ТИЧА /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.909317, 43.162] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 898, "name": "СПАРТАК /за Галата/" },
+      "geometry": { "type": "Point", "coordinates": [27.9229, 43.1696] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 900, "name": "ИВАНОВА чешма /за В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.9291, 43.170433] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 400, "name": "СТОПАНСКИ ДВОР /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.89295, 43.15262] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 401, "name": "ХРИСТО БАЕВ /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.8935, 43.1791344] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 402, "name": "ХРИСТО МАНОЛОВ /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.8895, 43.17943] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 403, "name": "ЧОНГОРА /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.887804, 43.1780663] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 902, "name": "ХРИСТО МАНОЛОВ /от В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.8885555, 43.1793671] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 606, "name": "ЦЕНТРАЛНА ПОЩА /за Аспарухово/" },
+      "geometry": { "type": "Point", "coordinates": [27.9097137, 43.20628] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 404, "name": "бл. 212 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8646488, 43.24038] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 405, "name": "Бл. 221 /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8641129, 43.2368774] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 406, "name": "АНТОН СТРАШИМИРОВ /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8760033, 43.232357] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 906, "name": "АНТОН СТРАШИМИРОВ /за Вл-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.8761959, 43.2312126] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 353, "name": "ОГОСТА /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8905163, 43.2343826] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 354, "name": "ЯНТРА /Вл-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.88905, 43.2372] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 355, "name": "ИСКЪР /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8849163, 43.2388344] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 853, "name": "ОГОСТА /за Вл-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.8907833, 43.2347832] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 854, "name": "ЯНТРА /център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8890343, 43.23705] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 855, "name": "ИСКЪР /за Вл-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.8839664, 43.23937] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 825, "name": "СКАЛАТА" },
+      "geometry": { "type": "Point", "coordinates": [27.8490334, 43.2497826] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 520,
+        "name": "АКАДЕМИЯТА /Цар Освободител/-2 /за ЖПГ /"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.92375, 43.2075157] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 649, "name": "КООПЕРАТИВЕН ПАЗАР /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.9043427, 43.2089539] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 149, "name": "КООПЕРАТИВЕН  ПАЗАР /за квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.9040337, 43.2097168] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 255, "name": "ВЕЖЕН /за център и Тополи/" },
+      "geometry": { "type": "Point", "coordinates": [27.8539, 43.2423] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 716, "name": "Бл.222/К.гр./ /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8628464, 43.2345963] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 411, "name": "ГЕО МИЛЕВ /за Център и Метал/" },
+      "geometry": { "type": "Point", "coordinates": [27.8796, 43.23185] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 911, "name": "ГЕО МИЛЕВ /квартали/" },
+      "geometry": { "type": "Point", "coordinates": [27.8799934, 43.2322464] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 412, "name": "ПОГЛЕД /Център и Метал/" },
+      "geometry": { "type": "Point", "coordinates": [27.8792, 43.2299652] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 1000, "name": "НОВ ОБРЪЩАЧ ПОД МОСТА" },
+      "geometry": { "type": "Point", "coordinates": [27.8964, 43.2011681] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 913, "name": "кап.ПЕТКО ВОЙВОДА /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8475933, 43.2454147] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 877, "name": "РАЗКЛОН КОНСТАНТИНОВО /за В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.77645, 43.16705] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 933, "name": "САТУРН" },
+      "geometry": { "type": "Point", "coordinates": [27.834, 43.152935] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 889, "name": "КАНТАРА /от В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.8824825, 43.14205] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 890, "name": "РАЗКЛ КРУШКИТЕ /за Вн/" },
+      "geometry": { "type": "Point", "coordinates": [27.8477, 43.1351662] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 395, "name": "ЧАКЪЛА /от Галата/" },
+      "geometry": { "type": "Point", "coordinates": [27.9273663, 43.1269836] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 691, "name": "КАТЕДРАЛАТА /площад/" },
+      "geometry": { "type": "Point", "coordinates": [27.9099483, 43.2047958] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 914, "name": "ТИС север-тролеи /център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8717842, 43.2392845] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 415, "name": "Морска гара" },
+      "geometry": { "type": "Point", "coordinates": [27.92153, 43.19358] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 944, "name": "Лятно кино Тракия за Център" },
+      "geometry": { "type": "Point", "coordinates": [27.90681, 43.2141876] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 945, "name": "Нептун за ЖП гара/Почивка" },
+      "geometry": { "type": "Point", "coordinates": [27.9125175, 43.2092171] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 419, "name": "Р-Т БОРОВЕЦ /по желание/" },
+      "geometry": { "type": "Point", "coordinates": [27.8802662, 43.155365] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 422, "name": "ДИМЯТ/Трансформатора /за Галата/" },
+      "geometry": { "type": "Point", "coordinates": [27.9006081, 43.1542] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 879, "name": "ПАРАКЛИСА" },
+      "geometry": { "type": "Point", "coordinates": [27.8967838, 43.153717] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 922, "name": "ДИМЯТ/Трансформатора /за В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.90046, 43.1542473] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 894, "name": "ПАРАКЛИСА Св.Марина /от Галата/" },
+      "geometry": { "type": "Point", "coordinates": [27.9305668, 43.1321678] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 423, "name": "ЛОЗАРСКА  /за Галата/" },
+      "geometry": { "type": "Point", "coordinates": [27.9039173, 43.1546173] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 923, "name": "КОШАРАТА/Лозарска /за В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.9038067, 43.1547852] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 424, "name": "ТИЧА /Старите лоза за Галата/" },
+      "geometry": { "type": "Point", "coordinates": [27.90855, 43.15447] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 924, "name": "ТИЧА /Старите лоза за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.90855, 43.154583] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 896, "name": "МОСТА  /за Галата/" },
+      "geometry": { "type": "Point", "coordinates": [27.9222336, 43.1291] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 893, "name": "САНТА МАРИЯ 2  /от Вн/" },
+      "geometry": { "type": "Point", "coordinates": [27.9191837, 43.1555328] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 927, "name": "За ГАЛАТА /по желание/" },
+      "geometry": { "type": "Point", "coordinates": [27.91545, 43.1715851] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 873, "name": "АМОНАЛ /за В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.8212223, 43.1824646] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 388, "name": "РАЗКЛОН КАНТАРА /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.8806324, 43.1446648] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 921, "name": "НПВЛК /за Галата/" },
+      "geometry": { "type": "Point", "coordinates": [27.8874, 43.1516151] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 502, "name": "Бл. 22  /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.92115, 43.2268] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 859, "name": "СОКОЛ /от В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.9072, 43.1772652] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 425, "name": "ОБРЪЩАЧ БОРОВЕЦ /голям/" },
+      "geometry": { "type": "Point", "coordinates": [27.9134674, 43.154] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 895, "name": "ЧАКЪЛА /за Галата/" },
+      "geometry": { "type": "Point", "coordinates": [27.92735, 43.1268] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 897, "name": "Обръщач Черноморец" },
+      "geometry": { "type": "Point", "coordinates": [27.91955, 43.1294823] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 420,
+        "name": "Малък обръщач Боровец /за Галата/ /за Галата/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.88555, 43.15148] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 899, "name": "ИВАНОВА чешма /от В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.929184, 43.1702347] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 398, "name": "СПАРТАК /от Галата/" },
+      "geometry": { "type": "Point", "coordinates": [27.9223175, 43.16987] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 930, "name": "ДЖАНАВАРА /селата/" },
+      "geometry": { "type": "Point", "coordinates": [27.8822, 43.18437] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 931, "name": "ОРАНЖЕРИИТЕ /за Зв-ца/" },
+      "geometry": { "type": "Point", "coordinates": [27.8514, 43.16477] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 935, "name": "НАВЕСА /за В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.7906017, 43.1752129] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 860, "name": "ОРЕЛ /от В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.90975, 43.1753654] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 937, "name": "Константиново Обръщач" },
+      "geometry": { "type": "Point", "coordinates": [27.78205, 43.1658173] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 939, "name": "бл. 407  /за Янко Мустаков/" },
+      "geometry": { "type": "Point", "coordinates": [27.8510838, 43.2523] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 621, "name": "МИР-2 /за жпг и Вл-во/" },
+      "geometry": { "type": "Point", "coordinates": [27.929533, 43.2238655] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 874, "name": "х.ЗВЕЗДИЦА /за В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.8063, 43.1820335] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 891, "name": "ГАЛАТА обръщач /за В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.9309, 43.161232] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 427, "name": "От Галата /пожелание/" },
+      "geometry": { "type": "Point", "coordinates": [27.9155712, 43.17165] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 885, "name": "ВЕТЕРАН /от В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.9303, 43.1417351] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 901, "name": "ХРИСТО БАЕВ /от В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.8935833, 43.179184] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 127, "name": "РАКОВСКИ /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.91445, 43.21005] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 297, "name": "ОСЪМ /от център/" },
+      "geometry": { "type": "Point", "coordinates": [27.8756, 43.2396] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 888, "name": "РАЗКЛ КАНТАРА /от Вн/" },
+      "geometry": { "type": "Point", "coordinates": [27.8805485, 43.1447334] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 657, "name": "ТРАФОПОСТ Каменар /за Вн/" },
+      "geometry": { "type": "Point", "coordinates": [27.89954, 43.2494431] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 653, "name": "РОСИЦА /за Вн/" },
+      "geometry": { "type": "Point", "coordinates": [27.90453, 43.2376671] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 652, "name": "КАНТОНА /за Вн/" },
+      "geometry": { "type": "Point", "coordinates": [27.9055, 43.23497] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 651, "name": "БАЛКАНТУРИСТ /за Вн/" },
+      "geometry": { "type": "Point", "coordinates": [27.90585, 43.23223] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 666, "name": "ЛОЗАРСКА  Въглен /за Вн/" },
+      "geometry": { "type": "Point", "coordinates": [27.9062672, 43.2285347] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 519, "name": "ШКОЛА МВР /за център/" },
+      "geometry": { "type": "Point", "coordinates": [27.86836, 43.2263947] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 266, "name": "БОТАНИЧЕСКА ГРАДИНА /за КК/" },
+      "geometry": { "type": "Point", "coordinates": [28.0073833, 43.23355] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 772, "name": "ЧАЙКА/Златни пясъци/-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [28.0194836, 43.2667656] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 26, "name": "РАЗКЛОН/Пивоварен завод/" },
+      "geometry": { "type": "Point", "coordinates": [27.851366, 43.2259331] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 687,
+        "name": "ВИЛИТЕ/Аладжа манастир/-2 /за Варна/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.9982662, 43.2595177] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 823,
+        "name": "ПОБЕДА/Цар Освободител/-2 /за Почивка/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.9045, 43.2250671] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 122, "name": "ЧЕРНОРИЗЕЦ ХРАБЪР /до училището/" },
+      "geometry": { "type": "Point", "coordinates": [27.9261341, 43.2245674] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 759, "name": "ЧЕРНОМОРЕЦ/Виница/-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9915, 43.2356834] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 113,
+        "name": "ОКР. БОЛНИЦА/Цар Освободител/ /за КК/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.916, 43.2132835] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 950, "name": "3-ти Март от център" },
+      "geometry": { "type": "Point", "coordinates": [27.8805676, 43.24] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 953, "name": "МУЗЕЯ /СЪБОРНИ за Аспарухово/" },
+      "geometry": { "type": "Point", "coordinates": [27.9146, 43.2083168] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 954, "name": "Димчо Дебелянов /Билетен център/" },
+      "geometry": { "type": "Point", "coordinates": [27.9083977, 43.203537] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 872, "name": "РИБАРСКО СЕЛИЩЕ /от В-на/" },
+      "geometry": { "type": "Point", "coordinates": [27.8367, 43.18503] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 264,
+        "name": "ГАЗОСТАНЦИЯ/Цар Освободител/ /за Вл-во/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.8948, 43.2317848] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 249,
+        "name": "СТАДИОНА /Вл-во бл. 118/ /за газстанция/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.842783, 43.2462845] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 390, "name": "РАЗКЛОН КРУШКИТЕ /от Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.84765, 43.1352158] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 393, "name": "САНТА МАРИЯ за Галата /за Галата/" },
+      "geometry": { "type": "Point", "coordinates": [27.9193, 43.1555] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 421, "name": "НПВЛК / за Варна/ /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.8874664, 43.151783] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 748,
+        "name": "ПАРК-МУЗЕЙ ВЛ.ВАРНЕНЧИК-2 /за Почивка/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.86975, 43.2326] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 836, "name": "МИР-3" },
+      "geometry": { "type": "Point", "coordinates": [27.9308453, 43.2257843] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 827, "name": "ОГОСТА" },
+      "geometry": { "type": "Point", "coordinates": [27.8907871, 43.23475] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 828, "name": "ОСЪМ" },
+      "geometry": { "type": "Point", "coordinates": [27.87581, 43.23957] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 835, "name": "ВИНИЦА" },
+      "geometry": { "type": "Point", "coordinates": [27.9879227, 43.2499275] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 832, "name": "НЕПТУН-2-ЖПГ" },
+      "geometry": { "type": "Point", "coordinates": [27.9125462, 43.20904] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 834, "name": "ИХА" },
+      "geometry": { "type": "Point", "coordinates": [27.8775826, 43.1866837] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2044, "name": "ВЪГЛЕН ЦЕНТЪР" },
+      "geometry": { "type": "Point", "coordinates": [27.85094, 43.295536] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2065, "name": "БАНОВО" },
+      "geometry": { "type": "Point", "coordinates": [27.67795, 43.2655] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2002, "name": "ЧУЧУРА" },
+      "geometry": { "type": "Point", "coordinates": [27.80455, 43.2552] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2502, "name": "ЧУЧУРА-2 /от с.Игнатиево/" },
+      "geometry": { "type": "Point", "coordinates": [27.8043, 43.254982] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2058, "name": "ЗАСМЯНО" },
+      "geometry": { "type": "Point", "coordinates": [27.6868839, 43.3896] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2503, "name": "ФЕРМАТА-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.7933674, 43.2509346] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2004, "name": "ИГНАТИЕВО СТОПА" },
+      "geometry": { "type": "Point", "coordinates": [27.7793159, 43.2482] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2504, "name": "ИГНАТИЕВО СТОПА - 2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.7796173, 43.248085] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2005, "name": "ИГНАТИЕВО ЦЕНТЪР /за Слънчево/" },
+      "geometry": { "type": "Point", "coordinates": [27.7758331, 43.25015] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2505, "name": "ИГНАТИЕВО ЦЕНТЪР - 2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.7752666, 43.2483] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2006, "name": "ИГНАТИЕВО ТРЕТА /за Слънчево/" },
+      "geometry": { "type": "Point", "coordinates": [27.77115, 43.2503] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2506, "name": "ИГНАТИЕВО ТРЕТА /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.771534, 43.24732] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2007, "name": "ИГНАТИЕВО ОБРЪЩАЧ /за Слънчево/" },
+      "geometry": { "type": "Point", "coordinates": [27.7665672, 43.2479668] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2008, "name": "РАЗКЛОН ПРИПЕК /за Слънчево/" },
+      "geometry": { "type": "Point", "coordinates": [27.7431335, 43.25408] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2508, "name": "РАЗКЛОН ПРИПЕК /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.7432175, 43.25395] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2009, "name": "ПРИПЕК ЦЕНТЪР /за Слънчево/" },
+      "geometry": { "type": "Point", "coordinates": [27.7379341, 43.254715] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2012, "name": "РАЗКЛОН БАНОВО /от Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.70785, 43.2443848] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2010, "name": "ПРИПЕК ТРЕТА /за Слънчево/" },
+      "geometry": { "type": "Point", "coordinates": [27.7327, 43.25345] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2510, "name": "ПРИПЕК ТРЕТА 2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.733017, 43.253418] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2011, "name": "ЖАР /за Слънчево/" },
+      "geometry": { "type": "Point", "coordinates": [27.7126827, 43.24848] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2511, "name": "ЖАР 2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.71275, 43.24845] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2068, "name": "НОВАКОВО" },
+      "geometry": { "type": "Point", "coordinates": [27.8289223, 43.3555374] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2013, "name": "ЧЕШМАТА СЛЪНЧЕВО /за Слънчево/" },
+      "geometry": { "type": "Point", "coordinates": [27.707634, 43.24822] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2513, "name": "СЛЪНЧЕВО ЧЕШМАТА 2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.7075329, 43.24805] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2014, "name": "СЛЪНЧЕВО ЦЕНТЪР" },
+      "geometry": { "type": "Point", "coordinates": [27.7081165, 43.2529831] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2016, "name": "БЛОКОВЕТЕ /за Слънчево/" },
+      "geometry": { "type": "Point", "coordinates": [27.812767, 43.2583656] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2015,
+        "name": "ПОЛИКЛИНИКА АКСАКОВО /за Слънчево/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.8165836, 43.2582169] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2515, "name": "ПОЛИКЛИНИКА АКСАКОВО 2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.8160667, 43.2582169] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2516, "name": "БЛОКОВЕТЕ 2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.8130665, 43.258316] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2517, "name": "ДОМ НА КАМИОНА 2 /за варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.85725, 43.2348671] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2017, "name": "ДОМ НА КАМИОНА /за Слънчево/" },
+      "geometry": { "type": "Point", "coordinates": [27.85655, 43.23517] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2072, "name": "РАДЕВО" },
+      "geometry": { "type": "Point", "coordinates": [27.7303448, 43.4113274] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2018, "name": "КУМАНОВО ЦЕНТЪР /от Вн/" },
+      "geometry": { "type": "Point", "coordinates": [27.9371948, 43.2698746] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2518, "name": "КУМАНОВО ЦЕНТЪР 2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9370651, 43.2699127] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2003, "name": "ФЕРМАТА /за Слънчево/" },
+      "geometry": { "type": "Point", "coordinates": [27.7934666, 43.2514648] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2026, "name": "С. КИЧЕВО-ЦЕНТЪР" },
+      "geometry": { "type": "Point", "coordinates": [27.9649887, 43.2761154] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2509, "name": "ПРИПЕК ЦЕНТЪР  2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.7382336, 43.2546158] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2512, "name": "РАЗКЛОН БАНОВО 2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.7077, 43.2444649] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2019, "name": "ДОБРОГЛЕД ПЪРВА" },
+      "geometry": { "type": "Point", "coordinates": [27.7668266, 43.2576942] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2519, "name": "ДОБРОГЛЕД ПЪРВА 2 /ЗА ВН/" },
+      "geometry": { "type": "Point", "coordinates": [27.7665253, 43.2579346] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2020, "name": "ДОБРОГЛЕД ВТОРА /ЗА ДОБРОГЛЕД/" },
+      "geometry": { "type": "Point", "coordinates": [27.765152, 43.26277] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2520, "name": "ДОБРОГЛЕД ВТОРА 2 /ЗА ВН/" },
+      "geometry": { "type": "Point", "coordinates": [27.7648525, 43.2629662] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2021, "name": "ДОБРОГЛЕД ЦЪРКВАТА /ЗА ДОБРОГЛЕД/" },
+      "geometry": { "type": "Point", "coordinates": [27.76438, 43.2662468] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2521, "name": "ДОБРОГЛЕД ЦЪРКВАТА 2 /ЗА ВН/" },
+      "geometry": { "type": "Point", "coordinates": [27.7641659, 43.2663956] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2022, "name": "ДОБРОГЛЕД ЧЕШМАТА /ЗА ДОБРОГЛЕД/" },
+      "geometry": { "type": "Point", "coordinates": [27.7642078, 43.269577] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2522, "name": "ДОБРОГЛЕД ЧЕШМАТА 2 /ЗА ВН/" },
+      "geometry": { "type": "Point", "coordinates": [27.7638226, 43.2695541] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2023, "name": "ДОБРОГЛЕД ОБРЪЩАЧ" },
+      "geometry": { "type": "Point", "coordinates": [27.7609329, 43.2741] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2024, "name": "СТОПАНСКИ ДВОР - КИЧЕВО" },
+      "geometry": { "type": "Point", "coordinates": [27.96368, 43.2678642] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2524, "name": "СТОПАНСКИ ДВОР-КИЧЕВО 2" },
+      "geometry": { "type": "Point", "coordinates": [27.9629936, 43.26802] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2025, "name": "РАЗКЛОН КИЧЕВО /от Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9607182, 43.274334] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2027, "name": "ГОЛЕМИЯ ЗАВОЙ /За Кичево/" },
+      "geometry": { "type": "Point", "coordinates": [27.9603672, 43.2329826] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2527, "name": "ГОЛЕМИЯ ЗАВОЙ-2 /от Кичево/" },
+      "geometry": { "type": "Point", "coordinates": [27.9603329, 43.2322655] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2028, "name": "ТЕЛЕВИЗИОННА КУЛА /от Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9599037, 43.2384529] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2528, "name": "ТЕЛЕВИЗИОННА КУЛА-2 /от Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9593029, 43.2384834] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2029, "name": "ПОДЕЛЕНИЕТО /ЗА КИЧЕВО/" },
+      "geometry": { "type": "Point", "coordinates": [27.9574146, 43.2432671] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2529, "name": "ПОДЕЛЕНИЕТО-2 /ОТ КИЧЕВО/" },
+      "geometry": { "type": "Point", "coordinates": [27.9569416, 43.2433624] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2030, "name": "ДОБРЕВА ЧЕШМА /за Кичево/" },
+      "geometry": { "type": "Point", "coordinates": [27.9587879, 43.24911] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2530, "name": "ДОБРЕВА ЧЕШМА /от Кичево/" },
+      "geometry": { "type": "Point", "coordinates": [27.95853, 43.2498] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2031, "name": "РАДИО -ПРЕДАВАТЕЛ /за Кичево/" },
+      "geometry": { "type": "Point", "coordinates": [27.9629078, 43.26274] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2531, "name": "РАДИО-ПРЕДАВАТЕЛ-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9622631, 43.2633324] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2532, "name": "РАЗКЛОН ОРЕШАК 2 /ЗА ВАРНА/" },
+      "geometry": { "type": "Point", "coordinates": [27.9496, 43.2917175] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2033, "name": "ОРЕШАК ПЪРВА /ЗА ОРЕШАК/" },
+      "geometry": { "type": "Point", "coordinates": [27.91786, 43.30244] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2533, "name": "ОРЕШАК ПЪРВА 2 /ЗА ВАРНА/" },
+      "geometry": { "type": "Point", "coordinates": [27.9182663, 43.30232] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2034, "name": "ОРЕШАК ЦЕНТЪР" },
+      "geometry": { "type": "Point", "coordinates": [27.9133911, 43.3014] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2035, "name": "РАЗКЛОН ОСЕНОВО /за Осеново/" },
+      "geometry": { "type": "Point", "coordinates": [27.96031, 43.3012581] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2535, "name": "РАЗКЛОН ОСЕНОВО-2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.959734, 43.3012352] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2036, "name": "КАМЪНИТЕ /за Осеново/" },
+      "geometry": { "type": "Point", "coordinates": [27.9684067, 43.3036652] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2536, "name": "КАМЪНИТЕ 2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.968317, 43.3038826] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2037, "name": "ПЯСЪЦИТЕ /за Осеново/" },
+      "geometry": { "type": "Point", "coordinates": [27.97285, 43.3062172] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2537, "name": "ПЯСЪЦИТЕ 2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9727783, 43.3064156] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2038, "name": "Могилите /за Осеново/" },
+      "geometry": { "type": "Point", "coordinates": [27.9783, 43.3092] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2039, "name": "ОРЕХИТЕ /за Осеново/" },
+      "geometry": { "type": "Point", "coordinates": [27.9824657, 43.3121834] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2539, "name": "ОРЕХИТЕ 2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9822617, 43.31241] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2040, "name": "ГОРНА МАХАЛА /за Осеново/" },
+      "geometry": { "type": "Point", "coordinates": [28.0035477, 43.3229027] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2540, "name": "ГОРНА МАХАЛА 2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [28.0034618, 43.32318] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2041, "name": "с.ОСЕНОВО ЦЕНТЪР" },
+      "geometry": { "type": "Point", "coordinates": [28.008976, 43.3229637] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2042, "name": "ГОРСКА /за Осеново/" },
+      "geometry": { "type": "Point", "coordinates": [27.9956951, 43.3188744] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2542, "name": "ГОРСКА 2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9955654, 43.3189659] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2043, "name": "ВЪГЛЕН ПЪРВА /ЗА ВЪГЛЕН/" },
+      "geometry": { "type": "Point", "coordinates": [27.85503, 43.29508] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2543, "name": "ВЪГЛЕН ПЪРВА 2 /ЗА ВАРНА/" },
+      "geometry": { "type": "Point", "coordinates": [27.8548241, 43.2949524] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2545, "name": "ЯРЕБИЧНА 2 /ЗА ВАРНА/" },
+      "geometry": { "type": "Point", "coordinates": [27.873642, 43.29614] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2046, "name": "ЯРЕБИЧНА ЦЕНТЪР" },
+      "geometry": { "type": "Point", "coordinates": [27.8737411, 43.29964] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2045, "name": "ЯРЕБИЧНА ПЪРВА /ЗА ЯРЕБИЧНА/" },
+      "geometry": { "type": "Point", "coordinates": [27.8736115, 43.29587] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2047, "name": "ДОЛИЩЕ ЦЕНТЪР" },
+      "geometry": { "type": "Point", "coordinates": [27.8931675, 43.33803] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2048, "name": "КУМАНОВО ПЪРВА /ЗА КУМАНОВО/" },
+      "geometry": { "type": "Point", "coordinates": [27.9352055, 43.2664757] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2548, "name": "КУМАНОВО ПЪРВА /ЗА ВАРНА/" },
+      "geometry": { "type": "Point", "coordinates": [27.9348621, 43.26652] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2049, "name": "КУМАНОВО ГРОБИЩА /ЗА КИЧЕВО/" },
+      "geometry": { "type": "Point", "coordinates": [27.9421921, 43.27388] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2549,
+        "name": "КУМАНОВО ГРОБИЩА 2 /ЗА ВАРНА/КУМАНОВО/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.94102, 43.2724876] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2050,
+        "name": "ИЗВОРСКО ЦЕНТЪР /ЗА Л. КАРАВЕЛОВО/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.7700882, 43.29492] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2550, "name": "ИЗВОРСКО ЦЕНТЪР 2 /ЗА ВАРНА/" },
+      "geometry": { "type": "Point", "coordinates": [27.7699585, 43.29481] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2051, "name": "ИЗВОРСКО ВТОРА /ЗА Л.КАРАВЕЛОВО/" },
+      "geometry": { "type": "Point", "coordinates": [27.7657528, 43.29481] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2551, "name": "ИЗВОРСКО ВТОРА 2 /ЗА ВАРНА/" },
+      "geometry": { "type": "Point", "coordinates": [27.7659683, 43.29475] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2052, "name": "ЗОРНИЦА ЦЕНТЪР" },
+      "geometry": { "type": "Point", "coordinates": [27.7313843, 43.32963] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2053, "name": "Л. КАРАВЕЛОВО ПЪРВА /ЗА ЗАСМЯНО/" },
+      "geometry": { "type": "Point", "coordinates": [27.781374, 43.34042] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2553, "name": "Л. КАРАВЕЛОВО ПЪРВА 2 /ЗА ВАРНА/" },
+      "geometry": { "type": "Point", "coordinates": [27.7812023, 43.34032] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2054, "name": "Л. КАРАВЕЛОВОЦЕНТЪР /ЗА ЗАСМЯНО/" },
+      "geometry": { "type": "Point", "coordinates": [27.77541, 43.34262] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2554, "name": "Л. КАРАВЕЛОВО ЦЕНТЪР 2 /ЗА ВАРНА/" },
+      "geometry": { "type": "Point", "coordinates": [27.7750874, 43.34263] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2055,
+        "name": "Л. КАРАВЕЛОВО-ВЕСЕЛИН /ЗА ЗАСМЯНО/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.7667828, 43.349144] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2555,
+        "name": "Л. КАРАВЕЛОВО-ВЕСЕЛИН 2 /ЗА ВАРНА/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.766655, 43.3490257] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2056, "name": "ВОДИЦА ПЪРВА /ЗА ЗАСМЯНО/" },
+      "geometry": { "type": "Point", "coordinates": [27.7391682, 43.36647] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2556, "name": "ВОДИЦА ПЪРВА 2 /ЗА ВАРНА/" },
+      "geometry": { "type": "Point", "coordinates": [27.7391033, 43.3663445] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2057, "name": "ВОДИЦА ЦЕНТЪР /ЗА ЗАСМЯНО/" },
+      "geometry": { "type": "Point", "coordinates": [27.7348537, 43.3695679] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2557, "name": "ВОДИЦА ЦЕНТЪР /ЗА ВАРНА/" },
+      "geometry": { "type": "Point", "coordinates": [27.73451, 43.3697548] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2059,
+        "name": "КЛИМЕНТОВО ЧИФЛИКА /ЗА ГЕН. КАНТАРДЖИЕВО/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.94662, 43.3391647] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2559, "name": "КЛИМЕНТОВО ЧИФЛИКА 2 /ЗА ВАРНА/" },
+      "geometry": { "type": "Point", "coordinates": [27.9463634, 43.3391953] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2060,
+        "name": "КЛИМЕНТОВО ЦЕНТЪР /ЗА ГЕН. КАНТАРДЖИЕВО/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.9487228, 43.34241] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2560, "name": "КЛИМЕНТОВО ЦЕНТЪР 2 /ЗА ВАРНА/" },
+      "geometry": { "type": "Point", "coordinates": [27.948595, 43.3426933] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2061, "name": "КАНТАРДЖИЕВО ЛОЗЕНГРАД /ОТ ВАРНА/" },
+      "geometry": { "type": "Point", "coordinates": [27.9754, 43.3614845] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2062, "name": "КАНТАРДЖИЕВО ЦЕНТЪР /ОТ ВАРНА/" },
+      "geometry": { "type": "Point", "coordinates": [27.9814034, 43.35976] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2066, "name": "Р-Н Л. КАРАВЕЛОВО /ЗА БОТЕВО/" },
+      "geometry": { "type": "Point", "coordinates": [27.788496, 43.3340721] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2566, "name": "Р-Н Л. КАРАВЕЛОВО 2 /ОТ БОТЕВО/" },
+      "geometry": { "type": "Point", "coordinates": [27.78826, 43.334198] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2071, "name": "ПЯСЪЧНИК /ЗА БОТЕВО/" },
+      "geometry": { "type": "Point", "coordinates": [27.7622738, 43.4012337] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2064, "name": "ГЕН. КАНТАРДЖИЕВО КМЕТСТВО" },
+      "geometry": { "type": "Point", "coordinates": [27.9843159, 43.35635] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2561,
+        "name": "КАНТАРДЖИЕВО ЛОЗЕНГРАД 2 /ЗА ВАРНА/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.9756165, 43.36165] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2562, "name": "КАНТАРДЖИЕВО ЦЕНТЪР 2 /ЗА ВАРНА/" },
+      "geometry": { "type": "Point", "coordinates": [27.9816, 43.3597832] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2032, "name": "РАЗКЛОН ОРЕШАК" },
+      "geometry": { "type": "Point", "coordinates": [27.9495621, 43.2917252] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2067, "name": "Р-Н НОВАКОВО /ОТ ВАРНА/" },
+      "geometry": { "type": "Point", "coordinates": [27.810276, 43.3663025] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2567, "name": "Р-Н НОВАКОВО 2 /ЗА ВАРНА/" },
+      "geometry": { "type": "Point", "coordinates": [27.8102112, 43.3667068] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2069, "name": "КРУМОВО ПЪРВА /ЗА БОТЕВО/" },
+      "geometry": { "type": "Point", "coordinates": [27.7910271, 43.38805] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2569, "name": "КРУМОВО ПЪРВА 2 /ЗА ВАРНА/" },
+      "geometry": { "type": "Point", "coordinates": [27.79107, 43.38791] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2070, "name": "КРУМОВО ЦЕНТЪР /ОТ ВАРНА/" },
+      "geometry": { "type": "Point", "coordinates": [27.7809, 43.3914032] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2570, "name": "КРУМОВО ЦЕНТЪР 2 /ЗА ВАРНА/" },
+      "geometry": { "type": "Point", "coordinates": [27.7808571, 43.3912468] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2571, "name": "ПЯСЪЧНИК 2 /ЗА ВАРНА/" },
+      "geometry": { "type": "Point", "coordinates": [27.7622738, 43.4010773] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2073, "name": "БОТЕВО ЦЕНТЪР /ОТ ВАРНА/" },
+      "geometry": { "type": "Point", "coordinates": [27.7182655, 43.4306068] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2573, "name": "БОТЕВО ЦЕНТЪР 2 /ЗА ВАРНА/" },
+      "geometry": { "type": "Point", "coordinates": [27.7182865, 43.4305038] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2074, "name": "БОТЕВО ЧЕШМАТА /ОТ ВАРНА/" },
+      "geometry": { "type": "Point", "coordinates": [27.7116337, 43.4287376] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2574, "name": "БОТЕВО ЧЕШМАТА 2 /ЗА ВАРНА/" },
+      "geometry": { "type": "Point", "coordinates": [27.71172, 43.4286041] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2075, "name": "БОТЕВО ТРЕТА" },
+      "geometry": { "type": "Point", "coordinates": [27.708374, 43.42799] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2063,
+        "name": "КАНТАРДЖИЕВО СРЕДНА МАХАЛА /ОТ ВАРНА/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.9815636, 43.357048] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2563,
+        "name": "КАНТАРДЖИЕВО СРЕДНА МАХАЛА 2 /ЗА ВАРНА/"
+      },
+      "geometry": { "type": "Point", "coordinates": [27.9816666, 43.3570175] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2538, "name": "Могилите 2 /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.97827, 43.3092232] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2525, "name": "РАЗКЛОН КИЧЕВО /за Варна/" },
+      "geometry": { "type": "Point", "coordinates": [27.9608841, 43.2741852] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2526, "name": "Р. КИЧЕВО /от Осеново/" },
+      "geometry": { "type": "Point", "coordinates": [27.9605675, 43.27444] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2575, "name": "ИГНАТИЕВО Ц-Р /от Доброглед/" },
+      "geometry": { "type": "Point", "coordinates": [27.7755356, 43.25017] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": 2576, "name": "ИГНАТИЕВО 3 /от Доброглед/" },
+      "geometry": { "type": "Point", "coordinates": [27.7711582, 43.2501945] }
+    }
+  ]
+}

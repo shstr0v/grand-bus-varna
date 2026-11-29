@@ -1,0 +1,32 @@
+name: grand-varna-bus-tests
+services:
+  backend:
+    extends: {file: docker-compose.base.yml, service: backend}
+  postgresql:
+    extends: {file: docker-compose.base.yml, service: postgresql}
+  redis:
+    extends: {file: docker-compose.base.yml, service: redis}
+  nginx:
+    extends: {file: docker-compose.base.yml, service: nginx}
+    environment:
+      TRANSPORT_HOST: fixture:8001
+      TRANSPORT_SCHEME: http
+    depends_on:
+      fixture: {condition: service_started}
+  fixture:
+    extends: {file: docker-compose.base.yml, service: code}
+    command: python tests/transport_fixture.py
+  unit:
+    extends: {file: docker-compose.base.yml, service: code}
+    build:
+      context: .
+      args: {INSTALL_TESTS: "true"}
+    environment:
+      BOOKMARK_TEST_URL: http://nginx
+      TRANSPORT_FIXTURE: "1"
+    depends_on:
+      nginx: {condition: service_healthy}
+    command: sh -c "python -m app.entrypoint.seed_demo && pytest -q"
+volumes:
+  pgdata:
+  redisdata:

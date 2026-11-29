@@ -1,0 +1,39 @@
+map $http_origin $transport_origin {
+    default "";
+    "~^${TRANSPORT_CORS_ORIGIN_REGEX}$" $http_origin;
+}
+server {
+    listen 80;
+    resolver 127.0.0.11 valid=60s ipv6=off;
+
+    location ~ ^/transport/Ajax/(FindStation|FindNearestStations|GetDestStations|FindStationDevices|GetLineState)$ {
+        add_header Access-Control-Allow-Origin $transport_origin always;
+        add_header Access-Control-Allow-Methods "GET, HEAD, OPTIONS" always;
+        add_header Access-Control-Allow-Headers "Authorization, Content-Type" always;
+        add_header Vary Origin always;
+        if ($request_method = OPTIONS) { return 204; }
+        if ($request_method !~ ^(GET|HEAD)$) { return 405; }
+
+        set $upstream_host ${TRANSPORT_HOST};
+        rewrite ^/transport(/Ajax/.*)$ $1 break;
+        proxy_pass ${TRANSPORT_SCHEME}://$upstream_host;
+        proxy_set_header Host $upstream_host;
+        proxy_pass_request_headers off;
+        proxy_pass_request_body off;
+        proxy_set_header Content-Length "";
+        proxy_hide_header Set-Cookie;
+        proxy_hide_header Access-Control-Allow-Origin;
+        proxy_hide_header Access-Control-Allow-Credentials;
+        proxy_ssl_server_name on;
+        proxy_ssl_verify on;
+        proxy_ssl_verify_depth 4;
+        proxy_ssl_trusted_certificate /etc/ssl/certs/ca-certificates.crt;
+        proxy_connect_timeout 5s;
+        proxy_read_timeout 15s;
+    }
+    location /transport/ { return 404; }
+    location / {
+        proxy_pass http://backend:8000;
+        proxy_set_header Host $http_host;
+    }
+}

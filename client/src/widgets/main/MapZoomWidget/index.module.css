@@ -1,0 +1,16 @@
+.zoom {
+  position: absolute;
+  top: calc(50% - 16px);
+  right: max(12px, env(safe-area-inset-right));
+  transform: translateY(-50%);
+  display: grid;
+  gap: 12px;
+  pointer-events: none;
+}
+
+@container (max-height: 420px) {
+  .zoom {
+    top: max(12px, env(safe-area-inset-top));
+    transform: none;
+  }
+}
